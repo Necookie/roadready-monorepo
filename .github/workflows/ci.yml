@@ -33,7 +33,6 @@ jobs:
           distribution: temurin
           java-version: 21
           cache: gradle
-      - uses: android-actions/setup-android@v3
       - run: pnpm install --frozen-lockfile
       - name: Build web bundle and sync to Android
         run: pnpm --filter @roadready/mobile sync
