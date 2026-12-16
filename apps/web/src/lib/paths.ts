@@ -4,7 +4,9 @@
  * the site root is one level up from this module.
  */
 const root = import.meta.env.DEV ? new URL("/", location.href) : new URL("../", import.meta.url);
-const explicit = location.pathname.endsWith(".html") || location.pathname.includes("/_f/");
+// Hosts without directory indexes (the native app, previews) need explicit index.html links.
+const explicit =
+  import.meta.env.PUBLIC_EXPLICIT_INDEX === "1" || location.pathname.endsWith(".html") || location.pathname.includes("/_f/");
 
 export function u(path: string): string {
   const [p, query] = path.split("?");

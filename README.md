@@ -8,6 +8,7 @@ Not an official app of the LTO or DOTr.
 
 ```
 apps/web           Astro + React islands + Tailwind (static site, Cloudflare Pages)
+apps/mobile        Capacitor wrapper: the same web build as a native Android app
 packages/content   Question bank, road sign SVGs, exam config, validator and build
 ```
 
@@ -22,6 +23,20 @@ pnpm validate   # checks the question bank
 pnpm build      # bank.json + static site in apps/web/dist
 pnpm --filter @roadready/web build:preview   # same site with relative links, for sub-path hosts
 ```
+
+## Mobile app (Android)
+
+The app bundles the web build, so it works fully offline. The Capacitor CLI needs Node 24+, and building the APK needs Android Studio or the Android SDK with JDK 21.
+
+```sh
+pnpm mobile:sync      # build the web bundle and copy it into the Android project
+pnpm mobile:android   # open the project in Android Studio
+pnpm mobile:apk       # debug APK in apps/mobile/android/app/build/outputs/apk/debug
+```
+
+CI builds a debug APK on every push to `main`: download it from the run's artifacts (`roadready-debug-apk`).
+
+App id: `me.dheynorlanda.roadready`. iOS can be added later with `npx cap add ios` on a Mac.
 
 ## Features
 

@@ -6,6 +6,12 @@
     "dev": "pnpm --filter @roadready/content build && pnpm --filter @roadready/web dev",
     "build": "pnpm --filter @roadready/content build && pnpm --filter @roadready/web build",
     "validate": "pnpm --filter @roadready/content validate",
-    "preview": "pnpm --filter @roadready/web preview"
+    "preview": "pnpm --filter @roadready/web preview",
+    "mobile:sync": "pnpm --filter @roadready/mobile sync",
+    "mobile:android": "pnpm --filter @roadready/mobile android",
+    "mobile:apk": "pnpm --filter @roadready/mobile apk"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }

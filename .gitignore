@@ -8,3 +8,5 @@ apps/web/public/bank.json
 .DS_Store
 apps/web/public/signs
 apps/web/dist-preview
+apps/web/dist-mobile
+apps/web/dist-mobile-src

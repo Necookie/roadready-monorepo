@@ -7,7 +7,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "build:preview": "astro build && node scripts/relativize.mjs"
+    "build:preview": "astro build && node scripts/relativize.mjs",
+    "build:mobile": "PUBLIC_EXPLICIT_INDEX=1 astro build --outDir dist-mobile-src && node scripts/relativize.mjs dist-mobile-src dist-mobile"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",

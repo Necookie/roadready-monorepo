@@ -3,8 +3,8 @@
 import { cpSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join, relative, dirname } from "node:path";
 
-const src = "dist";
-const out = "dist-preview";
+const src = process.argv[2] ?? "dist";
+const out = process.argv[3] ?? "dist-preview";
 rmSync(out, { recursive: true, force: true });
 cpSync(src, out, { recursive: true });
 rmSync(join(out, "sw.js"), { force: true });
