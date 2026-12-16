@@ -1,0 +1,127 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  /** Focus mode hides the navigation (question screens). */
+  focus?: boolean;
+}
+const { title, focus = false } = Astro.props;
+const path = Astro.url.pathname;
+
+const main = [
+  { href: "/", label: "Home", icon: "nav-home" },
+  { href: "/review/", label: "Reviewer", icon: "nav-review" },
+  { href: "/flashcards/", label: "Flashcards", icon: "nav-cards", badge: "flashcards" },
+  { href: "/exam/", label: "Mock exam", icon: "nav-exam" },
+  { href: "/progress/", label: "Progress", icon: "nav-progress" },
+];
+const extra = [
+  { href: "/mistakes/", label: "Mga Mali", icon: "nav-mistakes", badge: "mistakes" },
+  { href: "/signs/", label: "Mga karatula", icon: "nav-signs" },
+];
+const isActive = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+const pageTitle = title === "RoadReady" ? "RoadReady · LTO TDC reviewer" : `${title} · RoadReady`;
+---
+
+<!doctype html>
+<html lang="fil">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{pageTitle}</title>
+    <meta name="description" content="Libreng reviewer at mock exam para sa LTO Theoretical Driving Course. Tagalog at English. Hindi opisyal na app ng LTO o DOTr." />
+    <meta name="theme-color" content="#2952CC" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/app-icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+  </head>
+  <body style={`--sidebar-w:${focus ? "0px" : "248px"}`}>
+    {
+      !focus && (
+        <aside class="hidden lg:flex fixed inset-y-0 left-0 w-[248px] flex-col border-r-2 border-line bg-white p-5">
+          <a href="/" class="text-xl font-extrabold tracking-tight px-2 mb-6">
+            Road<span class="text-primary">Ready</span>
+          </a>
+          <nav class="flex flex-col gap-1.5" aria-label="Main">
+            {[...main, ...extra].map((item) => (
+              <a
+                href={item.href}
+                class="side-item flex items-center gap-3 rounded-[14px] border-2 border-transparent px-3 py-2 font-bold text-ink-2 hover:bg-page"
+                aria-current={isActive(item.href) ? "page" : undefined}
+              >
+                <img src={`/icons/${item.icon}.svg`} alt="" width="30" height="30" />
+                <span class="flex-1">{item.label}</span>
+                {item.badge && <span class="badge badge-count bp" data-badge={item.badge} hidden />}
+              </a>
+            ))}
+          </nav>
+          <div class="mt-auto card p-4">
+            <p class="text-sm font-bold">Naka-save sa device na ito</p>
+            <p class="text-xs text-ink-2 mt-1">Darating ang sign-in para ma-sync ang progress mo sa ibang device.</p>
+          </div>
+        </aside>
+      )
+    }
+
+    <div class:list={["min-h-dvh flex flex-col", !focus && "lg:pl-[248px]"]}>
+      <main class:list={["flex-1 w-full mx-auto px-5 pt-6 lg:px-10 lg:pt-10", focus ? "max-w-5xl" : "max-w-6xl pb-28 lg:pb-10"]}>
+        <slot />
+      </main>
+      <footer class:list={["px-5 lg:px-10 pb-6 text-xs text-ink-3", !focus && "mb-24 lg:mb-0"]}>
+        RoadReady · Hindi opisyal na app ng LTO o DOTr. Para sa pag-aaral lamang.
+      </footer>
+    </div>
+
+    {
+      !focus && (
+        <nav class="lg:hidden fixed inset-x-0 bottom-0 z-30 border-t-2 border-line bg-white pb-[env(safe-area-inset-bottom)]" aria-label="Main">
+          <ul class="grid grid-cols-5">
+            {main.map((item) => (
+              <li>
+                <a href={item.href} class="flex flex-col items-center gap-1 py-2" aria-current={isActive(item.href) ? "page" : undefined}>
+                  <span class="tab-tile">
+                    <img src={`/icons/${item.icon}.svg`} alt="" width="26" height="26" />
+                    {item.badge && <span class="badge badge-count bp absolute -top-2 -right-1" data-badge={item.badge} hidden />}
+                  </span>
+                  <span class:list={["text-[11px] font-bold leading-4", isActive(item.href) ? "text-primary-edge" : "text-ink-2"]}>{item.label}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+
+    <script is:inline>
+      (function () {
+        function paint() {
+          var s = {};
+          try {
+            s = JSON.parse(localStorage.getItem("rr:v1") || "{}");
+          } catch (e) {}
+          var cards = s.cards || {};
+          var now = Date.now();
+          var n = { mistakes: 0, flashcards: 0 };
+          for (var id in cards) {
+            if (cards[id].last === "wrong") n.mistakes++;
+            if (cards[id].due <= now) n.flashcards++;
+          }
+          document.querySelectorAll("[data-badge]").forEach(function (el) {
+            var v = n[el.getAttribute("data-badge")] || 0;
+            el.textContent = v > 99 ? "99+" : String(v);
+            el.hidden = v === 0;
+          });
+        }
+        paint();
+        window.addEventListener("storage", paint);
+        window.addEventListener("rr:change", paint);
+        if ("serviceWorker" in navigator && location.hostname !== "localhost") {
+          window.addEventListener("load", function () {
+            navigator.serviceWorker.register("/sw.js");
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

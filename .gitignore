@@ -1,0 +1,9 @@
+node_modules
+dist
+.astro
+apps/web/public/bank.json
+.env
+.env.*
+!.env.example
+.DS_Store
+apps/web/public/signs

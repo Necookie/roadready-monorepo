@@ -1,0 +1,212 @@
+[
+  {
+    "id": "sig-stop",
+    "category": "karatula",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang ibig sabihin ng karatulang ito?",
+      "en": "What does this sign mean?"
+    },
+    "choices": [
+      {
+        "tl": "Huminto nang tuluyan bago tumuloy",
+        "en": "Come to a full stop before going on"
+      },
+      {
+        "tl": "Bagalan lang ang takbo",
+        "en": "Just slow down"
+      },
+      {
+        "tl": "Bawal pumasok",
+        "en": "No entry"
+      },
+      {
+        "tl": "Paradahan",
+        "en": "Parking area"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang pulang octagon ay STOP. Huminto nang buo sa linya, tumingin sa magkabilang panig, at tumuloy lang kapag ligtas.",
+      "en": "A red octagon means STOP. Stop fully at the line, look both ways, and go only when it is safe."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
+    "sign": "stop.svg"
+  },
+  {
+    "id": "sig-yield",
+    "category": "karatula",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang dapat mong gawin kapag nakita mo ang karatulang ito?",
+      "en": "What should you do when you see this sign?"
+    },
+    "choices": [
+      {
+        "tl": "Magbigay-daan sa mga sasakyan at taong may karapatan sa daan",
+        "en": "Give way to vehicles and people who have the right of way"
+      },
+      {
+        "tl": "Huminto kahit walang ibang sasakyan",
+        "en": "Stop even if no other vehicle is around"
+      },
+      {
+        "tl": "Bilisan para makauna",
+        "en": "Speed up to go first"
+      },
+      {
+        "tl": "Bumusina bago tumuloy",
+        "en": "Honk before going on"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang nakabaligtad na tatsulok ay \"Give Way\". Bagalan at huminto kung kailangan para paunahin ang iba.",
+      "en": "An upside-down triangle means Give Way. Slow down and stop if needed to let others go first."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
+    "sign": "yield.svg"
+  },
+  {
+    "id": "sig-no-entry",
+    "category": "karatula",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang ibig sabihin ng karatulang ito?",
+      "en": "What does this sign mean?"
+    },
+    "choices": [
+      {
+        "tl": "Bawal pumasok ang sasakyan sa direksyong ito",
+        "en": "Vehicles may not enter in this direction"
+      },
+      {
+        "tl": "Bawal mag-U-turn",
+        "en": "No U-turn"
+      },
+      {
+        "tl": "Daan para sa bus lang",
+        "en": "Bus lane only"
+      },
+      {
+        "tl": "Dulo ng kalsada",
+        "en": "End of road"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang pulang bilog na may puting guhit ay \"No Entry\". Karaniwan itong nasa dulo ng one-way na kalsada.",
+      "en": "A red circle with a white bar means No Entry. It usually marks the far end of a one-way street."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
+    "sign": "no-entry.svg"
+  },
+  {
+    "id": "sig-ped",
+    "category": "karatula",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang babala ng karatulang ito?",
+      "en": "What does this sign warn you about?"
+    },
+    "choices": [
+      {
+        "tl": "May tawiran ng tao sa unahan",
+        "en": "A pedestrian crossing is ahead"
+      },
+      {
+        "tl": "Bawal maglakad sa kalsada",
+        "en": "No walking on the road"
+      },
+      {
+        "tl": "May paaralan sa kanan",
+        "en": "A school is on the right"
+      },
+      {
+        "tl": "Daan para sa tao lang",
+        "en": "Pedestrians only"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Babala ito na may tawiran sa unahan. Bagalan at maging handang huminto para sa tumatawid.",
+      "en": "This warns of a crossing ahead. Slow down and be ready to stop for people crossing."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
+    "sign": "pedestrian.svg"
+  },
+  {
+    "id": "sig-no-parking",
+    "category": "karatula",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang ibig sabihin ng karatulang ito?",
+      "en": "What does this sign mean?"
+    },
+    "choices": [
+      {
+        "tl": "Bawal pumarada",
+        "en": "No parking"
+      },
+      {
+        "tl": "Bawal huminto kahit sandali",
+        "en": "No stopping at any time"
+      },
+      {
+        "tl": "Paradahan ng motor",
+        "en": "Motorcycle parking"
+      },
+      {
+        "tl": "Bawal bumusina",
+        "en": "No honking"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang asul na bilog na may pulang guhit na pahilis ay \"No Parking\". Puwede kang huminto sandali para magbaba o magsakay, pero bawal iwan ang sasakyan.",
+      "en": "A blue circle with one red diagonal bar means No Parking. You may stop briefly to load or unload, but you may not leave the vehicle."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
+    "sign": "no-parking.svg"
+  },
+  {
+    "id": "sig-speed-60",
+    "category": "karatula",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang sinasabi ng karatulang ito?",
+      "en": "What does this sign tell you?"
+    },
+    "choices": [
+      {
+        "tl": "Hanggang 60 km/h lang ang pinakamabilis na takbo",
+        "en": "The top speed allowed is 60 km/h"
+      },
+      {
+        "tl": "Dapat tumakbo nang hindi bababa sa 60 km/h",
+        "en": "You must drive at least 60 km/h"
+      },
+      {
+        "tl": "60 metro pa bago ang liko",
+        "en": "60 meters to the next turn"
+      },
+      {
+        "tl": "Ruta bilang 60",
+        "en": "Route number 60"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang puting bilog na may pulang gilid at numero ay speed limit. Huwag lumampas sa nakasulat na bilis.",
+      "en": "A white circle with a red border and a number is a speed limit. Do not go faster than the number shown."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
+    "sign": "speed-60.svg"
+  }
+]

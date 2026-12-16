@@ -1,0 +1,13 @@
+---
+import App from "../../layouts/App.astro";
+import { ReviewCategory } from "../../components/Review";
+import categories from "../../../../../packages/content/categories.json";
+
+export function getStaticPaths() {
+  return categories.map((c) => ({ params: { category: c.id }, props: { name: c.tl } }));
+}
+const { category } = Astro.params;
+const { name } = Astro.props;
+---
+
+<App title={name} focus><ReviewCategory client:only="react" category={category} /></App>

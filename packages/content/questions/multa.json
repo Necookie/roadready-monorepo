@@ -1,0 +1,138 @@
+[
+  {
+    "id": "pen-distracted",
+    "category": "multa",
+    "status": "sample",
+    "stem": {
+      "tl": "Anong batas ang nagbabawal sa paggamit ng cellphone habang nagmamaneho?",
+      "en": "Which law bans using a phone while driving?"
+    },
+    "choices": [
+      {
+        "tl": "RA 10913, Anti-Distracted Driving Act",
+        "en": "RA 10913, the Anti-Distracted Driving Act"
+      },
+      {
+        "tl": "RA 10586",
+        "en": "RA 10586"
+      },
+      {
+        "tl": "RA 11229",
+        "en": "RA 11229"
+      },
+      {
+        "tl": "RA 4136",
+        "en": "RA 4136"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ipinagbabawal ng RA 10913 ang pag-text, pagtawag at paggamit ng gadget habang nagmamaneho, pati habang nakahinto sa trapiko.",
+      "en": "RA 10913 bans texting, calling and using gadgets while driving, including while stopped in traffic."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "pen-drunk",
+    "category": "multa",
+    "status": "sample",
+    "stem": {
+      "tl": "Anong batas ang nagpaparusa sa pagmamaneho nang lasing o nakadroga?",
+      "en": "Which law penalizes driving drunk or on drugs?"
+    },
+    "choices": [
+      {
+        "tl": "RA 10586, Anti-Drunk and Drugged Driving Act",
+        "en": "RA 10586, the Anti-Drunk and Drugged Driving Act"
+      },
+      {
+        "tl": "RA 10913",
+        "en": "RA 10913"
+      },
+      {
+        "tl": "RA 8750",
+        "en": "RA 8750"
+      },
+      {
+        "tl": "RA 10054",
+        "en": "RA 10054"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Sa ilalim ng RA 10586, maaaring ipa-test ang driver at maparusahan kapag lasing o nakadroga habang nagmamaneho.",
+      "en": "Under RA 10586, drivers can be tested and penalized for driving drunk or on drugs."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "pen-helmet",
+    "category": "multa",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang hinihingi ng RA 10054 sa mga nakamotorsiklo?",
+      "en": "What does RA 10054 require of motorcycle riders?"
+    },
+    "choices": [
+      {
+        "tl": "Standard na helmet para sa driver at angkas",
+        "en": "A standard helmet for the rider and the back rider"
+      },
+      {
+        "tl": "Helmet para sa driver lang",
+        "en": "A helmet for the rider only"
+      },
+      {
+        "tl": "Reflector vest tuwing gabi",
+        "en": "A reflective vest at night"
+      },
+      {
+        "tl": "Lisensya ng angkas",
+        "en": "A license for the back rider"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang RA 10054 (Motorcycle Helmet Act) ay nag-uutos na naka-standard na helmet ang driver at ang angkas.",
+      "en": "RA 10054 (Motorcycle Helmet Act) requires both the rider and the back rider to wear a standard helmet."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "pen-seatbelt",
+    "category": "multa",
+    "status": "sample",
+    "stem": {
+      "tl": "Anong batas ang nag-uutos ng paggamit ng seatbelt?",
+      "en": "Which law requires the use of seat belts?"
+    },
+    "choices": [
+      {
+        "tl": "RA 8750, Seat Belts Use Act",
+        "en": "RA 8750, the Seat Belts Use Act"
+      },
+      {
+        "tl": "RA 10054",
+        "en": "RA 10054"
+      },
+      {
+        "tl": "RA 10913",
+        "en": "RA 10913"
+      },
+      {
+        "tl": "RA 10586",
+        "en": "RA 10586"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang RA 8750 ang nag-uutos na mag-seatbelt ang driver at mga pasahero habang tumatakbo ang sasakyan.",
+      "en": "RA 8750 requires the driver and passengers to wear seat belts while the vehicle is moving."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  }
+]

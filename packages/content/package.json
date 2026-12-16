@@ -1,0 +1,9 @@
+{
+  "name": "@roadready/content",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

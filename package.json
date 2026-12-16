@@ -1,0 +1,11 @@
+{
+  "name": "roadready",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "dev": "pnpm --filter @roadready/content build && pnpm --filter @roadready/web dev",
+    "build": "pnpm --filter @roadready/content build && pnpm --filter @roadready/web build",
+    "validate": "pnpm --filter @roadready/content validate",
+    "preview": "pnpm --filter @roadready/web preview"
+  }
+}

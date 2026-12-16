@@ -1,0 +1,138 @@
+[
+  {
+    "id": "safe-distance",
+    "category": "ligtas",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang ligtas na pagitan sa sasakyang sinusundan mo sa normal na panahon?",
+      "en": "What is a safe gap to the vehicle ahead in normal weather?"
+    },
+    "choices": [
+      {
+        "tl": "Hindi bababa sa 3 segundo",
+        "en": "At least 3 seconds"
+      },
+      {
+        "tl": "Kalahating segundo",
+        "en": "Half a second"
+      },
+      {
+        "tl": "Isang dangkal",
+        "en": "A hand's width"
+      },
+      {
+        "tl": "Kahit gaano kalapit basta mabagal",
+        "en": "Any distance, as long as you are slow"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Gamitin ang 3-second rule: dapat lumipas ang 3 segundo bago mo maabot ang puntong dinaanan ng sasakyan sa unahan. Dagdagan ito kapag umuulan.",
+      "en": "Use the 3-second rule: at least 3 seconds should pass before you reach the point the car ahead just passed. Add more in rain."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "safe-wet",
+    "category": "ligtas",
+    "status": "sample",
+    "stem": {
+      "tl": "Basa ang kalsada dahil sa ulan. Ano ang dapat mong gawin?",
+      "en": "The road is wet from rain. What should you do?"
+    },
+    "choices": [
+      {
+        "tl": "Bagalan at dagdagan ang pagitan sa unahan",
+        "en": "Slow down and leave a bigger gap ahead"
+      },
+      {
+        "tl": "Biglang pumreno kapag dumudulas",
+        "en": "Brake hard if you start to slide"
+      },
+      {
+        "tl": "Buksan ang hazard lights habang tumatakbo",
+        "en": "Turn on hazard lights while moving"
+      },
+      {
+        "tl": "Sundan nang malapit ang ilaw ng nasa unahan",
+        "en": "Follow close to the lights of the car ahead"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Mas matagal huminto sa basang kalsada. Bagalan, dagdagan ang pagitan, at iwasan ang biglang preno o liko.",
+      "en": "Stopping takes longer on a wet road. Slow down, leave more room, and avoid sudden braking or steering."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "safe-ambulance",
+    "category": "ligtas",
+    "status": "sample",
+    "stem": {
+      "tl": "May paparating na ambulansya na naka-sirena sa likod mo. Ano ang gagawin mo?",
+      "en": "An ambulance with its siren on is coming up behind you. What do you do?"
+    },
+    "choices": [
+      {
+        "tl": "Tumabi sa kanan at magbigay-daan",
+        "en": "Move to the right and give way"
+      },
+      {
+        "tl": "Bilisan para hindi maharangan",
+        "en": "Speed up so you are not in the way"
+      },
+      {
+        "tl": "Huminto sa gitna ng kalsada",
+        "en": "Stop in the middle of the road"
+      },
+      {
+        "tl": "Sundan ang ambulansya para makalusot",
+        "en": "Follow the ambulance to get through"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Tumabi sa kanang gilid hangga't maaari at hayaang makadaan ang emergency vehicle.",
+      "en": "Pull over to the right edge as far as you safely can and let the emergency vehicle pass."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "safe-lane-change",
+    "category": "ligtas",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang tamang gawin bago lumipat ng lane?",
+      "en": "What is the right thing to do before changing lanes?"
+    },
+    "choices": [
+      {
+        "tl": "Mag-signal, tumingin sa salamin at sa blind spot",
+        "en": "Signal, check your mirrors and your blind spot"
+      },
+      {
+        "tl": "Lumipat agad at saka mag-signal",
+        "en": "Move over first, then signal"
+      },
+      {
+        "tl": "Bumusina lang",
+        "en": "Just honk"
+      },
+      {
+        "tl": "Bilisan para makasingit",
+        "en": "Speed up to cut in"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Mag-signal nang maaga, tingnan ang salamin, lumingon sa blind spot, at lumipat lang kapag may sapat na puwang.",
+      "en": "Signal early, check your mirrors, look over your shoulder at the blind spot, and move only when there is enough room."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "karatula", "tl": "Mga karatula", "en": "Road signs", "illustration": "cat-signs.svg" },
+  { "id": "batas", "tl": "Batas trapiko", "en": "Traffic laws", "illustration": "cat-law.svg" },
+  { "id": "ligtas", "tl": "Ligtas na pagmamaneho", "en": "Safe driving", "illustration": "cat-safety.svg" },
+  { "id": "multa", "tl": "Paglabag at parusa", "en": "Violations and penalties", "illustration": "cat-fines.svg" }
+]

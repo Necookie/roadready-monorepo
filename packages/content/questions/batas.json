@@ -1,0 +1,138 @@
+[
+  {
+    "id": "law-ra4136",
+    "category": "batas",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang pangunahing batas sa trapiko at transportasyon sa Pilipinas?",
+      "en": "What is the main land transportation and traffic law in the Philippines?"
+    },
+    "choices": [
+      {
+        "tl": "RA 4136, Land Transportation and Traffic Code",
+        "en": "RA 4136, the Land Transportation and Traffic Code"
+      },
+      {
+        "tl": "RA 10913",
+        "en": "RA 10913"
+      },
+      {
+        "tl": "RA 8750",
+        "en": "RA 8750"
+      },
+      {
+        "tl": "RA 10054",
+        "en": "RA 10054"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Ang RA 4136 ang batayang batas para sa pagpaparehistro, lisensya at mga patakaran sa kalsada.",
+      "en": "RA 4136 is the base law for vehicle registration, licensing and road rules."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "law-documents",
+    "category": "batas",
+    "status": "sample",
+    "stem": {
+      "tl": "Ano ang dapat mong dala kapag nagmamaneho?",
+      "en": "What must you carry while driving?"
+    },
+    "choices": [
+      {
+        "tl": "Lisensya at OR/CR ng sasakyan",
+        "en": "Your license and the vehicle's OR/CR"
+      },
+      {
+        "tl": "Kahit anong ID na may litrato",
+        "en": "Any photo ID"
+      },
+      {
+        "tl": "Birth certificate",
+        "en": "Your birth certificate"
+      },
+      {
+        "tl": "Wala, basta kilala ka ng enforcer",
+        "en": "Nothing, as long as the enforcer knows you"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Dalhin ang lisensya mo at ang OR/CR (Official Receipt at Certificate of Registration) ng sasakyan.",
+      "en": "Carry your license and the vehicle's OR/CR (Official Receipt and Certificate of Registration)."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "law-intersection",
+    "category": "batas",
+    "status": "sample",
+    "stem": {
+      "tl": "Sabay kayong dumating ng isa pang sasakyan sa interseksyon na walang ilaw o karatula. Sino ang uunahin?",
+      "en": "You and another vehicle reach an intersection with no lights or signs at the same time. Who goes first?"
+    },
+    "choices": [
+      {
+        "tl": "Ang sasakyang nasa kanan mo",
+        "en": "The vehicle on your right"
+      },
+      {
+        "tl": "Ang sasakyang nasa kaliwa mo",
+        "en": "The vehicle on your left"
+      },
+      {
+        "tl": "Kung sino ang mas malaki",
+        "en": "Whichever is bigger"
+      },
+      {
+        "tl": "Kung sino ang unang bumusina",
+        "en": "Whoever honks first"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Sa RA 4136, ang nasa kaliwa ang magbibigay-daan sa sasakyang nasa kanan kapag halos sabay ang dating.",
+      "en": "Under RA 4136, the driver on the left gives way to the vehicle on the right when both arrive at about the same time."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  },
+  {
+    "id": "law-overtake",
+    "category": "batas",
+    "status": "sample",
+    "stem": {
+      "tl": "Saan bawal mag-overtake?",
+      "en": "Where is overtaking not allowed?"
+    },
+    "choices": [
+      {
+        "tl": "Sa kurbada o paakyat na hindi tanaw ang unahan",
+        "en": "On a curve or hill where you cannot see ahead"
+      },
+      {
+        "tl": "Sa diretsong kalsada na malinaw ang unahan",
+        "en": "On a straight road with a clear view ahead"
+      },
+      {
+        "tl": "Kapag walang paparating na sasakyan",
+        "en": "When there is no oncoming traffic"
+      },
+      {
+        "tl": "Sa highway na may dalawang lane sa iisang direksyon",
+        "en": "On a highway with two lanes going the same way"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "tl": "Bawal mag-overtake kung hindi mo tanaw ang daan sa unahan, gaya ng sa kurbada, paakyat, interseksyon at tawiran.",
+      "en": "Do not overtake where you cannot see the road ahead, such as on curves, hills, intersections and crossings."
+    },
+    "verified": null,
+    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "RoadReady · LTO TDC reviewer",
+  "short_name": "RoadReady",
+  "description": "Reviewer at mock exam para sa LTO Theoretical Driving Course. Hindi opisyal na app ng LTO o DOTr.",
+  "lang": "fil",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#2952CC",
+  "icons": [
+    { "src": "/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

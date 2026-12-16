@@ -1,0 +1,7 @@
+{
+  "confirmed": false,
+  "note": "Placeholder values. Replace with the official LTO TDC exam numbers once confirmed.",
+  "questionCount": 60,
+  "timeLimitMinutes": 60,
+  "passPercent": 75
+}
