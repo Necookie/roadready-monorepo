@@ -1,6 +1,7 @@
 import { u } from "../lib/paths";
 import type { Lang, Question } from "../lib/bank";
 import { useT } from "../lib/i18n";
+import { SaveButton } from "./SaveButton";
 
 type Props = {
   q: Question;
@@ -25,7 +26,10 @@ export function QuestionView({ q, lang, order, picked, revealed, onPick }: Props
   return (
     <div key={q.id} className="rise">
       {q.status === "sample" && <span className="badge bg-line text-ink-2 mb-3">{t("sample")}</span>}
-      <h2 className="text-xl leading-[26px] font-bold">{q.stem[lang]}</h2>
+      <div className="flex items-start gap-2">
+        <h2 className="flex-1 text-xl leading-[26px] font-bold">{q.stem[lang]}</h2>
+        <SaveButton id={q.id} className="-mt-1.5 -mr-2" />
+      </div>
       {q.sign && (
         <div className="card mt-4 p-5 grid place-items-center">
           <img src={u(`/signs/${q.sign}`)} alt="" className="h-36 w-auto max-w-full" />

@@ -3,12 +3,15 @@ import type { Bank } from "../lib/bank";
 import { useT } from "../lib/i18n";
 import { u } from "../lib/paths";
 import { Mark } from "./Question";
+import { SaveButton } from "./SaveButton";
+import { useStore } from "../lib/store";
 import { BankGate, LangToggle, PageHeader } from "./ui";
 
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
 function StudyView({ bank }: { bank: Bank }) {
   const { lang, t } = useT();
+  const { saved } = useStore();
   const [cat, setCat] = useState("all");
   const [query, setQuery] = useState("");
   const [answers, setAnswers] = useState(true);
@@ -16,14 +19,18 @@ function StudyView({ bank }: { bank: Bank }) {
   const list = useMemo(() => {
     const q = norm(query.trim());
     return bank.questions.filter((x) => {
-      if (cat !== "all" && x.category !== cat) return false;
+      if (cat === "saved" ? !saved.includes(x.id) : cat !== "all" && x.category !== cat) return false;
       if (!q) return true;
       const text = [x.stem.tl, x.stem.en, ...x.choices.flatMap((c) => [c.tl, c.en])].join(" ");
       return norm(text).includes(q);
     });
-  }, [bank, cat, query]);
+  }, [bank, cat, query, saved]);
 
-  const chips = [{ id: "all", label: t("all") }, ...bank.categories.map((c) => ({ id: c.id, label: c[lang] }))];
+  const chips = [
+    { id: "all", label: t("all") },
+    { id: "saved", label: `${t("saved")} (${saved.length})` },
+    ...bank.categories.map((c) => ({ id: c.id, label: c[lang] })),
+  ];
 
   return (
     <div className="max-w-3xl">
@@ -62,7 +69,7 @@ function StudyView({ bank }: { bank: Bank }) {
         </button>
       </div>
 
-      {list.length === 0 && <p className="card p-6 text-center text-ink-2">{t("noResults")}</p>}
+      {list.length === 0 && <p className="card p-6 text-center text-ink-2">{cat === "saved" && !query ? t("savedEmpty") : t("noResults")}</p>}
 
       <ol className="flex flex-col gap-3">
         {list.map((q, i) => (
@@ -70,7 +77,10 @@ function StudyView({ bank }: { bank: Bank }) {
             <div className="flex gap-3">
               <span className="text-sm font-bold text-ink-3 tabular-nums w-7 flex-none">{i + 1}.</span>
               <div className="flex-1 min-w-0">
-                <p className="font-bold leading-snug">{q.stem[lang]}</p>
+                <div className="flex items-start gap-2">
+                  <p className="flex-1 font-bold leading-snug">{q.stem[lang]}</p>
+                  <SaveButton id={q.id} className="-mt-2 -mr-2" />
+                </div>
                 {q.sign && <img src={u(`/signs/${q.sign}`)} alt="" loading="lazy" className="h-24 w-auto mt-3" />}
                 <ul className="mt-3 flex flex-col gap-1.5">
                   {q.choices.map((c, k) => {

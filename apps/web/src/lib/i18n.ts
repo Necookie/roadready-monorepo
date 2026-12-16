@@ -99,6 +99,15 @@ const tl = {
   hideAnswers: "Itago ang sagot",
   noResults: "Walang tanong na tugma sa hinanap mo.",
   questionsCount: "tanong",
+  save: "I-save",
+  saved: "Naka-save",
+  savedTitle: "Mga naka-save",
+  savedEmpty: "Wala ka pang naka-save na tanong. I-tap ang bookmark sa isang tanong para balikan ito rito.",
+  quickTitle: "Mabilisang 10",
+  quickSub: "10 tanong mula sa lahat ng kategorya. Uunahin ang hindi mo pa nasasagot at ang mga mali mo.",
+  savedSub: "Ulitin ang mga tanong na na-bookmark mo.",
+  reviewAll: "Suriin lahat ng sagot",
+  reviewMistakesOnly: "Mga mali lang",
   examLinkSub: "Subukan ang buong exam",
 };
 
@@ -200,6 +209,15 @@ const en: typeof tl = {
   hideAnswers: "Hide answers",
   noResults: "No questions match your search.",
   questionsCount: "questions",
+  save: "Save",
+  saved: "Saved",
+  savedTitle: "Saved questions",
+  savedEmpty: "You haven't saved any questions yet. Tap the bookmark on a question to come back to it here.",
+  quickTitle: "Quick 10",
+  quickSub: "10 questions from every category. Unanswered and missed questions come first.",
+  savedSub: "Practice the questions you bookmarked.",
+  reviewAll: "Review all answers",
+  reviewMistakesOnly: "Mistakes only",
   examLinkSub: "Take a full exam",
 };
 

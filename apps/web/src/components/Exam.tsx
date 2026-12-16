@@ -354,6 +354,7 @@ function ResultView({ bank }: { bank: Bank }) {
   const id = new URLSearchParams(location.search).get("id");
   const rec = s.exams.find((r) => r.id === id) ?? (id ? undefined : s.exams[0]);
   const shown = useCountUp(rec?.score ?? 0);
+  const [reviewAll, setReviewAll] = useState(false);
   const byId = useMemo(() => new Map(bank.questions.map((q) => [q.id, q])), [bank]);
 
   if (!rec)
@@ -368,6 +369,7 @@ function ResultView({ bank }: { bank: Bank }) {
 
   const pct = Math.round((rec.score / rec.total) * 100);
   const wrong = rec.items.filter((it) => byId.get(it.id) && it.picked !== byId.get(it.id)!.answer);
+  const shownItems = reviewAll ? rec.items.filter((it) => byId.get(it.id)) : wrong;
 
   return (
     <div className="max-w-3xl">
@@ -411,23 +413,30 @@ function ResultView({ bank }: { bank: Bank }) {
           })}
       </section>
 
-      {wrong.length > 0 && (
+      <div className="flex items-center justify-between mt-8 mb-3 gap-3">
+        <h2 className="text-xl font-bold">
+          {reviewAll ? t("reviewAll") : `${t("yourMistakes")} (${wrong.length})`}
+        </h2>
+        <button type="button" className="link text-sm" onClick={() => setReviewAll((v) => !v)}>
+          {reviewAll ? t("reviewMistakesOnly") : t("reviewAll")}
+        </button>
+      </div>
+      {shownItems.length > 0 && (
         <>
-          <h2 className="text-xl font-bold mt-8 mb-3">
-            {t("yourMistakes")} ({wrong.length})
-          </h2>
           <section className="flex flex-col gap-3">
-            {wrong.map((it) => {
+            {shownItems.map((it) => {
               const q = byId.get(it.id)!;
+              const ok = it.picked === q.answer;
               return (
                 <details key={it.id} className="card p-4 group">
                   <summary className="cursor-pointer list-none flex gap-3 items-start">
-                    {q.sign && <img src={u(`/signs/${q.sign}`)} alt="" width={40} height={40} />}
+                    <Mark ok={ok} size={20} />
+                    {q.sign && <img src={u(`/signs/${q.sign}`)} alt="" className="h-10 w-10 object-contain" />}
                     <span className="flex-1 font-bold">{q.stem[lang]}</span>
                     <span className="text-xs font-bold text-primary group-open:hidden">{t("why")}</span>
                   </summary>
                   <div className="mt-3 text-sm flex flex-col gap-1.5">
-                    <p className="text-bad-edge">
+                    <p className={ok ? "text-good-ink" : "text-bad-edge"}>
                       <span className="font-bold">{t("yourAnswer")}:</span> {it.picked === null ? t("noAnswer") : q.choices[it.picked][lang]}
                     </p>
                     <p className="text-good-ink">

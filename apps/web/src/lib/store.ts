@@ -36,9 +36,10 @@ export type State = {
   exams: ExamRecord[];
   days: string[];
   lastCategory?: string;
+  saved: string[];
 };
 
-const empty = (): State => ({ lang: "tl", cards: {}, exams: [], days: [] });
+const empty = (): State => ({ lang: "tl", cards: {}, exams: [], days: [], saved: [] });
 
 let state: State | null = null;
 const listeners = new Set<() => void>();
@@ -90,7 +91,7 @@ export function useStore(): State {
 export const today = () => new Date().toLocaleDateString("en-CA");
 
 function nextCard(prev: Card | undefined, correct: boolean, now: number): Card {
-  const box = correct ? Math.min(5, (prev?.box ?? 0) + 1) : 1;
+  const box = correct ? Math.min(5, (prev?.box ?? 1) + 1) : 1;
   return {
     box,
     due: now + INTERVALS[box - 1] * DAY,
@@ -123,6 +124,9 @@ export function saveExam(rec: ExamRecord, results: { id: string; correct: boolea
 }
 
 export const setLang = (lang: Lang) => setState((s) => ({ ...s, lang }));
+export const toggleSaved = (id: string) =>
+  setState((s) => ({ ...s, saved: s.saved.includes(id) ? s.saved.filter((x) => x !== id) : [...s.saved, id] }));
+
 export const setLastCategory = (id: string) => setState((s) => ({ ...s, lastCategory: id }));
 
 export function streak(days: string[]): number {

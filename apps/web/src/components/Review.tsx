@@ -24,6 +24,26 @@ function HubView({ bank }: { bank: Bank }) {
   return (
     <div>
       <PageHeader title={t("reviewTitle")} sub={t("reviewSub")} right={<LangToggle />} />
+      <div className="grid sm:grid-cols-2 gap-3 mb-3">
+        <a href={u("/review/quick/")} className="b3d btn-primary rounded-[20px] p-4 flex items-center gap-4">
+          <span className="w-12 h-12 rounded-full bg-white/15 grid place-items-center text-2xl font-extrabold">10</span>
+          <span className="flex-1">
+            <span className="block font-extrabold">{t("quickTitle")}</span>
+            <span className="block text-sm text-white/85">{t("quickSub")}</span>
+          </span>
+        </a>
+        <a href={u("/review/saved/")} className="b3d bg-white rounded-[20px] p-4 flex items-center gap-4">
+          <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z" fill="#F6C445" stroke="#1E2430" strokeWidth="1.6" strokeLinejoin="round" />
+          </svg>
+          <span className="flex-1">
+            <span className="block font-bold">
+              {t("savedTitle")} ({s.saved.length})
+            </span>
+            <span className="block text-sm text-ink-2">{t("savedSub")}</span>
+          </span>
+        </a>
+      </div>
       <div className="grid sm:grid-cols-2 gap-3">
         {bank.categories.map((c, i) => {
           const st = categoryStats(bank, s, c.id);
@@ -100,9 +120,50 @@ function MistakesRun({ bank }: { bank: Bank }) {
         />
       </div>
     );
-  return <Practice key={round} questions={qs} title={t("mistakesTitle")} backHref="/" onRestart={() => setRound((r) => r + 1)} />;
+  return <Practice key={round} questions={qs} title={t("mistakesTitle")} backHref={u("/")} onRestart={() => setRound((r) => r + 1)} />;
 }
 
 export function Mistakes() {
   return <BankGate>{(bank) => <MistakesRun bank={bank} />}</BankGate>;
+}
+
+function QuickRun({ bank }: { bank: Bank }) {
+  const { t } = useT();
+  const [round, setRound] = useState(0);
+  const qs = useMemo(() => practiceOrder(bank.questions, getState()).slice(0, 10), [bank, round]);
+  return <Practice key={round} questions={qs} title={t("quickTitle")} backHref={u("/review/")} onRestart={() => setRound((r) => r + 1)} />;
+}
+
+export function QuickQuiz() {
+  return <BankGate>{(bank) => <QuickRun bank={bank} />}</BankGate>;
+}
+
+function SavedRun({ bank }: { bank: Bank }) {
+  const { t } = useT();
+  const [round, setRound] = useState(0);
+  const qs = useMemo(() => {
+    const ids = new Set(getState().saved);
+    return shuffle(bank.questions.filter((q) => ids.has(q.id)));
+  }, [bank, round]);
+  if (!qs.length)
+    return (
+      <div>
+        <PageHeader title={t("savedTitle")} sub={t("savedSub")} />
+        <EmptyState
+          img={u("/illustrations/empty-clear-road.svg")}
+          title={t("savedTitle")}
+          sub={t("savedEmpty")}
+          action={
+            <a className="btn btn-primary b3d" href={u("/study/")}>
+              {t("studyTitle")}
+            </a>
+          }
+        />
+      </div>
+    );
+  return <Practice key={round} questions={qs} title={t("savedTitle")} backHref={u("/review/")} onRestart={() => setRound((r) => r + 1)} />;
+}
+
+export function SavedQuiz() {
+  return <BankGate>{(bank) => <SavedRun bank={bank} />}</BankGate>;
 }
