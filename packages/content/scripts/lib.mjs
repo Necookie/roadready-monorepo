@@ -21,8 +21,11 @@ export function validate({ categories, exam, questions }) {
   const errors = [];
   const catIds = new Set(categories.map((c) => c.id));
   const seen = new Set();
-  for (const k of ["questionCount", "timeLimitMinutes", "passPercent"]) {
-    if (!Number.isFinite(exam[k]) || exam[k] <= 0) errors.push(`exam-config.json: ${k} must be a positive number`);
+  if (!Array.isArray(exam.presets) || !exam.presets.length) errors.push("exam-config.json: needs at least one preset");
+  for (const p of exam.presets ?? []) {
+    for (const k of ["questionCount", "timeLimitMinutes", "passPercent"]) {
+      if (!Number.isFinite(p[k]) || p[k] <= 0) errors.push(`exam-config.json: preset ${p.id} ${k} must be a positive number`);
+    }
   }
   for (const q of questions) {
     const at = `${q._file} ${q.id ?? "(no id)"}`;

@@ -1,7 +1,8 @@
 {
   "confirmed": false,
-  "note": "Placeholder values. Replace with the official LTO TDC exam numbers once confirmed.",
-  "questionCount": 60,
-  "timeLimitMinutes": 60,
-  "passPercent": 75
+  "note": "Based on public LTO exam guides (40 items for non-professional, 60 for professional, 75% to pass). Not confirmed by the LTO.",
+  "presets": [
+    { "id": "nonpro", "tl": "Non-professional", "en": "Non-professional", "questionCount": 40, "timeLimitMinutes": 30, "passPercent": 75 },
+    { "id": "pro", "tl": "Professional", "en": "Professional", "questionCount": 60, "timeLimitMinutes": 60, "passPercent": 75 }
+  ]
 }

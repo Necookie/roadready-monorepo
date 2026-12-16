@@ -10,6 +10,7 @@ const SESSION_KEY = "rr:exam";
 
 type Session = {
   id: string;
+  passPercent: number;
   startedAt: number;
   deadline: number;
   items: { id: string; order: number[] }[];
@@ -31,14 +32,28 @@ const writeSession = (s: Session | null) => {
   } catch {}
 };
 
-const examSize = (bank: Bank) => Math.min(bank.exam.questionCount, bank.questions.length);
+const PRESET_KEY = "rr:preset";
 
 /* ---------- Setup ---------- */
 
 function SetupView({ bank }: { bank: Bank }) {
-  const { t } = useT();
+  const { lang, t } = useT();
   const s = useStore();
-  const n = examSize(bank);
+  const [presetId, setPresetId] = useState(() => {
+    try {
+      return localStorage.getItem(PRESET_KEY) ?? bank.exam.presets[0].id;
+    } catch {
+      return bank.exam.presets[0].id;
+    }
+  });
+  const preset = bank.exam.presets.find((p) => p.id === presetId) ?? bank.exam.presets[0];
+  const n = Math.min(preset.questionCount, bank.questions.length);
+  const choose = (id: string) => {
+    setPresetId(id);
+    try {
+      localStorage.setItem(PRESET_KEY, id);
+    } catch {}
+  };
   const start = () => {
     const now = Date.now();
     // Spread questions across categories, then mix.
@@ -47,8 +62,9 @@ function SetupView({ bank }: { bank: Bank }) {
     for (let i = 0; picked.length < n; i++) byCat.forEach((list) => list[i] && picked.length < n && picked.push(list[i]));
     writeSession({
       id: now.toString(36),
+      passPercent: preset.passPercent,
       startedAt: now,
-      deadline: now + bank.exam.timeLimitMinutes * 60_000,
+      deadline: now + preset.timeLimitMinutes * 60_000,
       items: shuffle(picked).map((q) => ({ id: q.id, order: inOrder(q.choices.length) })),
       picks: {},
       current: 0,
@@ -57,12 +73,30 @@ function SetupView({ bank }: { bank: Bank }) {
   };
   const facts = [
     { v: n, l: t("examItems") },
-    { v: bank.exam.timeLimitMinutes, l: t("examMinutes") },
-    { v: `${bank.exam.passPercent}%`, l: t("examPass") },
+    { v: preset.timeLimitMinutes, l: t("examMinutes") },
+    { v: `${Math.ceil((n * preset.passPercent) / 100)}/${n}`, l: t("examPass") },
   ];
   return (
     <div className="max-w-2xl">
       <PageHeader title={t("examTitle")} sub={t("examSub")} right={<LangToggle />} />
+      <div className="grid grid-cols-2 gap-3 mb-4" role="radiogroup" aria-label={t("examType")}>
+        {bank.exam.presets.map((p) => (
+          <button
+            key={p.id}
+            type="button"
+            role="radio"
+            aria-checked={p.id === preset.id}
+            onClick={() => choose(p.id)}
+            className="option b3d !block text-left"
+            data-state={p.id === preset.id ? "selected" : "default"}
+          >
+            <span className="block font-bold">{p[lang]}</span>
+            <span className="block text-sm text-ink-2 font-medium">
+              {p.questionCount} {t("examItems")} · {p.timeLimitMinutes} {t("examMinutes")}
+            </span>
+          </button>
+        ))}
+      </div>
       <section className="card p-6">
         <div className="grid grid-cols-3 gap-3">
           {facts.map((f) => (
@@ -72,7 +106,7 @@ function SetupView({ bank }: { bank: Bank }) {
             </div>
           ))}
         </div>
-        {n < bank.exam.questionCount && <p className="text-sm text-ink-2 mt-5">{t("examFewer", { n })}</p>}
+        {n < preset.questionCount && <p className="text-sm text-ink-2 mt-5">{t("examFewer", { n })}</p>}
         {!bank.exam.confirmed && <p className="text-xs text-ink-3 mt-2">{t("examUnconfirmed")}</p>}
         <button className="btn btn-primary b3d w-full mt-6" onClick={start}>
           {t("examStart")}
@@ -158,8 +192,8 @@ function RunView({ bank }: { bank: Bank }) {
       durationSec: Math.round((Date.now() - session.startedAt) / 1000),
       total,
       score,
-      passPercent: bank.exam.passPercent,
-      passed: score / total >= bank.exam.passPercent / 100,
+      passPercent: session.passPercent ?? 75,
+      passed: score / total >= (session.passPercent ?? 75) / 100,
       perCat,
       items: session.items.map((it) => ({ id: it.id, picked: session.picks[it.id] ?? null })),
     };

@@ -71,7 +71,7 @@ Questions live in `packages/content/questions/<category>.json`:
 - Choices are shown in their stored order (A, B, C), like the real exam.
 - The bank holds 118 questions transcribed from two TDC reviewer videos (Paps Nards, 2024 Parts 1 and 2), with English translations and the signs redrawn as SVG in `packages/content/signs/`.
 
-`packages/content/exam-config.json` holds the exam size, time limit and passing score. The values are placeholders until the official numbers are confirmed.
+`packages/content/exam-config.json` holds the mock exam presets: non-professional (40 items, 30 minutes) and professional (60 items, 60 minutes), both 75% to pass. These follow public LTO exam guides and are not confirmed by the LTO.
 
 ## Deploy (Cloudflare Pages)
 

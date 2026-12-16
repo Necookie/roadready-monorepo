@@ -17,11 +17,16 @@ export type Question = {
 
 export type Category = Text & { id: string; illustration: string };
 
-export type ExamConfig = {
-  confirmed: boolean;
+export type ExamPreset = Text & {
+  id: string;
   questionCount: number;
   timeLimitMinutes: number;
   passPercent: number;
+};
+
+export type ExamConfig = {
+  confirmed: boolean;
+  presets: ExamPreset[];
 };
 
 export type Bank = {
