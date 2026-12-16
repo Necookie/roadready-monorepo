@@ -17,6 +17,7 @@ const main = [
   { href: "/progress/", label: "Progress", icon: "nav-progress" },
 ];
 const extra = [
+  { href: "/study/", label: "Lahat ng tanong", icon: "nav-study" },
   { href: "/mistakes/", label: "Mga Mali", icon: "nav-mistakes", badge: "mistakes" },
   { href: "/signs/", label: "Mga karatula", icon: "nav-signs" },
 ];
@@ -35,6 +36,13 @@ const pageTitle = title === "RoadReady" ? "RoadReady · LTO TDC reviewer" : `${t
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/app-icon-192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RoadReady" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content="Libreng reviewer at mock exam para sa LTO Theoretical Driving Course. 118 tanong, Tagalog at English." />
+    <meta property="og:image" content={new URL("/og.png", Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body style={`--sidebar-w:${focus ? "0px" : "248px"}`}>
     {

@@ -110,8 +110,9 @@ function HomeView({ bank }: { bank: Bank }) {
       </section>
 
       <h2 className="text-xl font-bold mt-8 mb-3">{t("quickLinks")}</h2>
-      <section className="grid sm:grid-cols-3 gap-3">
+      <section className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
         <QuickLink href={u("/exam/")} icon="nav-exam" title={t("examTitle")} sub={lastExam ? `${t("examLast")}: ${lastExam.score}/${lastExam.total}` : t("examLinkSub")} />
+        <QuickLink href={u("/study/")} icon="nav-study" title={t("studyTitle")} sub={t("studyLinkSub")} />
         <QuickLink href={u("/mistakes/")} icon="nav-mistakes" title={t("mistakesTitle")} sub={t("mistakesLinkSub")} />
         <QuickLink href={u("/signs/")} icon="nav-signs" title={t("signsLink")} sub={t("signsLinkSub")} />
       </section>

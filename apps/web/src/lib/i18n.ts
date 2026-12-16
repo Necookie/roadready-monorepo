@@ -89,6 +89,15 @@ const tl = {
   signsLink: "Mga karatula",
   signsLinkSub: "Tingnan lahat ng karatula",
   mistakesLinkSub: "Ulitin ang mga mali mo",
+  studyTitle: "Lahat ng tanong",
+  studySub: "Basahin ang buong reviewer kasama ang tamang sagot. Gamitin ang search para mahanap ang isang tanong.",
+  studyLinkSub: "Basahin lahat kasama ang sagot",
+  search: "Hanapin ang tanong o sagot",
+  all: "Lahat",
+  showAnswers: "Ipakita ang sagot",
+  hideAnswers: "Itago ang sagot",
+  noResults: "Walang tanong na tugma sa hinanap mo.",
+  questionsCount: "tanong",
   examLinkSub: "Subukan ang buong exam",
 };
 
@@ -180,6 +189,15 @@ const en: typeof tl = {
   signsLink: "Road signs",
   signsLinkSub: "See every sign",
   mistakesLinkSub: "Retry what you missed",
+  studyTitle: "All questions",
+  studySub: "Read the whole reviewer with the correct answers. Use search to find a question.",
+  studyLinkSub: "Read everything with answers",
+  search: "Search questions or answers",
+  all: "All",
+  showAnswers: "Show answers",
+  hideAnswers: "Hide answers",
+  noResults: "No questions match your search.",
+  questionsCount: "questions",
   examLinkSub: "Take a full exam",
 };
 
