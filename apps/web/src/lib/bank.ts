@@ -11,7 +11,7 @@ export type Question = {
   stem: Text;
   choices: Text[];
   answer: number;
-  explanation: Text;
+  explanation?: Text;
   sign?: string;
 };
 
@@ -61,7 +61,10 @@ export function useBank() {
   return { bank, error, retry: () => setAttempt((n) => n + 1) };
 }
 
-/** Random order of choice indexes, so the right answer isn't always in the same spot. */
+/** Choices keep the order of the real exam (A, B, C). */
+export const inOrder = (n: number) => Array.from({ length: n }, (_, i) => i);
+
+/** Random order of indexes. */
 export function shuffled(n: number): number[] {
   const a = Array.from({ length: n }, (_, i) => i);
   for (let i = a.length - 1; i > 0; i--) {

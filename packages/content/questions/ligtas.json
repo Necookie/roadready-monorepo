@@ -1,138 +1,1225 @@
 [
   {
-    "id": "safe-distance",
+    "id": "tdc-a003",
     "category": "ligtas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang ligtas na pagitan sa sasakyang sinusundan mo sa normal na panahon?",
-      "en": "What is a safe gap to the vehicle ahead in normal weather?"
+      "tl": "Ang tamang senyas ng kamay kapag kumakanan ay?",
+      "en": "The correct hand signal for turning right is?"
     },
     "choices": [
       {
-        "tl": "Hindi bababa sa 3 segundo",
-        "en": "At least 3 seconds"
+        "tl": "Ang kaliwang braso ay nakaturo sa kaliwa",
+        "en": "Left arm pointing left"
       },
       {
-        "tl": "Kalahating segundo",
-        "en": "Half a second"
+        "tl": "Ang kaliwang braso ay nakaturo sa itaas",
+        "en": "Left arm pointing up"
       },
       {
-        "tl": "Isang dangkal",
-        "en": "A hand's width"
-      },
-      {
-        "tl": "Kahit gaano kalapit basta mabagal",
-        "en": "Any distance, as long as you are slow"
+        "tl": "Ang kaliwang braso ay nakapababa, at ang kamay ay nakaturo sa baba",
+        "en": "Left arm pointing down, with the hand pointing down"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Gamitin ang 3-second rule: dapat lumipas ang 3 segundo bago mo maabot ang puntong dinaanan ng sasakyan sa unahan. Dagdagan ito kapag umuulan.",
-      "en": "Use the 3-second rule: at least 3 seconds should pass before you reach the point the car ahead just passed. Add more in rain."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "safe-wet",
+    "id": "tdc-a023",
     "category": "ligtas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Basa ang kalsada dahil sa ulan. Ano ang dapat mong gawin?",
-      "en": "The road is wet from rain. What should you do?"
+      "tl": "Sa kalsadang pandalawahang sasakyan, ang pag-overtake ay pinahihintulutan sa:",
+      "en": "On a two-lane road, overtaking is allowed on the:"
     },
     "choices": [
       {
-        "tl": "Bagalan at dagdagan ang pagitan sa unahan",
-        "en": "Slow down and leave a bigger gap ahead"
+        "tl": "Kanang bahagi ng kalsada o bangketa",
+        "en": "Right side of the road or the sidewalk"
       },
       {
-        "tl": "Biglang pumreno kapag dumudulas",
-        "en": "Brake hard if you start to slide"
+        "tl": "Kurbada/blind curve na may buong linyang dilaw",
+        "en": "Curve or blind curve with a solid yellow line"
       },
       {
-        "tl": "Buksan ang hazard lights habang tumatakbo",
-        "en": "Turn on hazard lights while moving"
-      },
-      {
-        "tl": "Sundan nang malapit ang ilaw ng nasa unahan",
-        "en": "Follow close to the lights of the car ahead"
+        "tl": "Kaliwang lane",
+        "en": "Left lane"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Mas matagal huminto sa basang kalsada. Bagalan, dagdagan ang pagitan, at iwasan ang biglang preno o liko.",
-      "en": "Stopping takes longer on a wet road. Slow down, leave more room, and avoid sudden braking or steering."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "safe-ambulance",
+    "id": "tdc-a027",
     "category": "ligtas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "May paparating na ambulansya na naka-sirena sa likod mo. Ano ang gagawin mo?",
-      "en": "An ambulance with its siren on is coming up behind you. What do you do?"
+      "tl": "Sa interseksiyon na walang mga karatulang nagsasabing huminto o magbigay ng daan, dalawang sasakyan ang sabay na dumating sa anggulong 90 digri sa isa't isa. Sinong drayber ang dapat magbigay daan?",
+      "en": "At an intersection without stop or give way signs, two vehicles arrive at the same time at a 90-degree angle to each other. Which driver must give way?"
     },
     "choices": [
       {
-        "tl": "Tumabi sa kanan at magbigay-daan",
-        "en": "Move to the right and give way"
+        "tl": "Ang drayber ng sasakyan sa kanan",
+        "en": "The driver of the vehicle on the right"
       },
       {
-        "tl": "Bilisan para hindi maharangan",
-        "en": "Speed up so you are not in the way"
+        "tl": "Ang drayber ng sasakyan sa kaliwa",
+        "en": "The driver of the vehicle on the left"
       },
       {
-        "tl": "Huminto sa gitna ng kalsada",
-        "en": "Stop in the middle of the road"
-      },
-      {
-        "tl": "Sundan ang ambulansya para makalusot",
-        "en": "Follow the ambulance to get through"
+        "tl": "Alinman sa dalawa ay may unang karapatan",
+        "en": "Either one has the first right"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Tumabi sa kanang gilid hangga't maaari at hayaang makadaan ang emergency vehicle.",
-      "en": "Pull over to the right edge as far as you safely can and let the emergency vehicle pass."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "safe-lane-change",
+    "id": "tdc-a031",
     "category": "ligtas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang tamang gawin bago lumipat ng lane?",
-      "en": "What is the right thing to do before changing lanes?"
+      "tl": "Ano ang pinakaligtas na alituntunin habang ikaw ay nagmamaneho?",
+      "en": "What is the safest rule while you are driving?"
     },
     "choices": [
       {
-        "tl": "Mag-signal, tumingin sa salamin at sa blind spot",
-        "en": "Signal, check your mirrors and your blind spot"
+        "tl": "Huwag ipilit ang karapatan sa daan",
+        "en": "Don't insist on your right of way"
       },
       {
-        "tl": "Lumipat agad at saka mag-signal",
-        "en": "Move over first, then signal"
+        "tl": "Bumusina upang maigiit ang iyong karapatan sa daan",
+        "en": "Honk to assert your right of way"
       },
       {
-        "tl": "Bumusina lang",
-        "en": "Just honk"
-      },
-      {
-        "tl": "Bilisan para makasingit",
-        "en": "Speed up to cut in"
+        "tl": "Laging igiit ang karapatan sa daan",
+        "en": "Always insist on your right of way"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Mag-signal nang maaga, tingnan ang salamin, lumingon sa blind spot, at lumipat lang kapag may sapat na puwang.",
-      "en": "Signal early, check your mirrors, look over your shoulder at the blind spot, and move only when there is enough room."
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a032",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang pagmamaneho kapag malakas ang ulan ay lubhang mapanganib dahil hindi makakakita ng maigi. Ano ang dapat mong gawin?",
+      "en": "Driving in heavy rain is very dangerous because you cannot see well. What should you do?"
     },
+    "choices": [
+      {
+        "tl": "Kapag hindi makakita ng mahigit sa 20 metro sa harapan mo, i-switch ang hazard lights/headlight at maghanap ng ligtas na mapaparadahan",
+        "en": "If you can't see more than 20 meters ahead, switch on your hazard lights/headlights and look for a safe place to park"
+      },
+      {
+        "tl": "I-switch ang headlights at bagalan ang takbo o di kaya naman ay huminto sa isang ligtas na lugar kung ang sitwasyon ay mapanganib",
+        "en": "Switch on your headlights and slow down, or stop in a safe place if the situation is dangerous"
+      },
+      {
+        "tl": "I-switch ang hazard lights, bumusina at magpatuloy sa pagmamaneho",
+        "en": "Switch on your hazard lights, honk and keep driving"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a033",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag ang minamaneho mong sasakyan ay lumihis sa kalsada o tumama sa poste ng kuryente o nakaparadang sasakyan, malamang na ang dahilan nito ay:",
+      "en": "If your vehicle runs off the road or hits a power pole or a parked vehicle, the likely cause is:"
+    },
+    "choices": [
+      {
+        "tl": "Mabilis ang iyong pagpapatakbo at nawalan ka ng kontrol sa iyong sasakyan",
+        "en": "You were going fast and lost control of your vehicle"
+      },
+      {
+        "tl": "Nawalan ng preno",
+        "en": "Your brakes failed"
+      },
+      {
+        "tl": "Mag-o-overtake ka sana",
+        "en": "You were about to overtake"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a034",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Paano mo malalampasan ang stress o tensyon?",
+      "en": "How can you overcome stress or tension?"
+    },
+    "choices": [
+      {
+        "tl": "Paghinto, pagbaba sa sasakyan, pagsigaw kahit kanino at paghamon ng away sa mga nagtatanong",
+        "en": "Stop, get out of the vehicle, shout at anyone and challenge people who ask to a fight"
+      },
+      {
+        "tl": "Huminga nang malalim, maupo nang maayos, makinig sa mga nakakaaliw na tugtog, pagbigay ng tamang distansya sa harap at pagbigay ng karagdagang oras sa biyahe",
+        "en": "Breathe deeply, sit properly, listen to relaxing music, keep a proper distance ahead and allow extra travel time"
+      },
+      {
+        "tl": "Pagmaneho nang mas mabilis, pagkinig sa maingay na tugtog, pagsigaw sa mga iba pang motorista at paghamon ng away",
+        "en": "Drive faster, listen to loud music, shout at other motorists and pick fights"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a035",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang una mong dapat gawin kung ikaw ay nakaranas ng tire blowout?",
+      "en": "What is the first thing you should do if you have a tire blowout?"
+    },
+    "choices": [
+      {
+        "tl": "Huwag tapakan ang preno at mag-focus sa manibela",
+        "en": "Don't step on the brake and focus on steering"
+      },
+      {
+        "tl": "Agad na tapakan ang brakes upang maiwasan ang pagbangga sa mga sasakyan na nasa iyong harapan",
+        "en": "Brake right away to avoid hitting the vehicles in front of you"
+      },
+      {
+        "tl": "Patayin ang makina",
+        "en": "Turn off the engine"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a036",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Sa gabi kapag papalapit sa isang kurbada o interseksiyon na mahirap makita ang kasalubong, siguraduhing:",
+      "en": "At night, when approaching a curve or intersection where oncoming traffic is hard to see, make sure to:"
+    },
+    "choices": [
+      {
+        "tl": "Patayin ang headlight upang makita ng mga motorista ang iyong sasakyan",
+        "en": "Turn off your headlights so motorists can see your vehicle"
+      },
+      {
+        "tl": "Sumenyas sa pamamagitan ng pagpatay-sindi ng headlight upang malaman ng mga tao at mga kasalubong na motorista na papalapit ka sa kurbada o interseksiyon",
+        "en": "Signal by flashing your headlights so people and oncoming motorists know you are approaching the curve or intersection"
+      },
+      {
+        "tl": "I-switch ang mga ilaw sa loob ng sasakyan upang makita ng mga makakasalubong ang iyong sasakyan",
+        "en": "Turn on the interior lights so oncoming traffic can see your vehicle"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a037",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kung minsan, dumaraan ang drayber sa isang kalye na maraming sasakyan at tao. Alin sa mga sumusunod ang dapat niyang gawin?",
+      "en": "Sometimes a driver passes through a street with many vehicles and people. Which of the following should he do?"
+    },
+    "choices": [
+      {
+        "tl": "Bagalan ang takbo at tingnan kung ligtas ang pagdaan",
+        "en": "Slow down and check that it is safe to pass"
+      },
+      {
+        "tl": "Magpatuloy sa normal na takbo",
+        "en": "Keep driving at normal speed"
+      },
+      {
+        "tl": "Huminto anuman ang mangyari",
+        "en": "Stop no matter what"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a038",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang maayos na drayber ay matutugunan ang responsibilidad sa lipunan sa pamamagitan ng:",
+      "en": "A good driver meets his responsibility to society by:"
+    },
+    "choices": [
+      {
+        "tl": "Pagmaneho nang maingay upang mapansin ng mga nadadaanang residente",
+        "en": "Driving noisily so residents notice him"
+      },
+      {
+        "tl": "Laging pagsasaalang-alang sa mga tumatawid sa kalsada at sa mga sasakyang nakapaligid",
+        "en": "Always being considerate of people crossing the road and the vehicles around him"
+      },
+      {
+        "tl": "Maya't mayang pagbusina upang takutin ang mga naglalakad",
+        "en": "Honking often to scare pedestrians"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a039",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Alin ang tamang disiplina sa kalsada?",
+      "en": "What is the right discipline on the road?"
+    },
+    "choices": [
+      {
+        "tl": "Magtago sa mga enforcer sa panahon ng Oplan Sita",
+        "en": "Hide from enforcers during Oplan Sita"
+      },
+      {
+        "tl": "Sundin ang payo ng mga matatanda",
+        "en": "Follow the advice of elders"
+      },
+      {
+        "tl": "Alamin at sundin ang mga batas trapiko",
+        "en": "Know and follow traffic laws"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a042",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Mahirap magmaneho ng gabi kaya dapat gawin ang sumusunod kapag may kasalubong na sasakyan:",
+      "en": "Driving at night is difficult, so do the following when there is an oncoming vehicle:"
+    },
+    "choices": [
+      {
+        "tl": "Hinaan ang ilaw sa pamamagitan ng pagsindi sa low beam",
+        "en": "Dim your lights by switching to low beam"
+      },
+      {
+        "tl": "Lakasan ang ilaw sa pamamagitan ng pagsindi sa high beam",
+        "en": "Brighten your lights by switching to high beam"
+      },
+      {
+        "tl": "Sindihan ang mga headlight, on and off",
+        "en": "Switch your headlights on and off"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a043",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat mong gawin kapag nagmamaneho sa highway na maraming lubak?",
+      "en": "What should you do when driving on a highway with many potholes?"
+    },
+    "choices": [
+      {
+        "tl": "Bilisan ang takbo",
+        "en": "Speed up"
+      },
+      {
+        "tl": "Bagalan ang takbo",
+        "en": "Slow down"
+      },
+      {
+        "tl": "Palaging lumipat ng lane",
+        "en": "Keep changing lanes"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a044",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang pagwawalang bahala sa ilaw trapiko kapag gabi ay:",
+      "en": "Ignoring traffic lights at night:"
+    },
+    "choices": [
+      {
+        "tl": "Makatutulong upang higit kang maging magaling na drayber",
+        "en": "Will help you become a better driver"
+      },
+      {
+        "tl": "Maaari kang maaksidente at mamatay",
+        "en": "Can get you into an accident and killed"
+      },
+      {
+        "tl": "Makatitipid sa konsumo ng gasolina o krudo",
+        "en": "Saves gasoline or diesel"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a045",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Alin sa mga sumusunod ang kwalipikasyon ng isang maayos na drayber?",
+      "en": "Which of the following is a qualification of a good driver?"
+    },
+    "choices": [
+      {
+        "tl": "Mga drayber na marunong gumamit ng clutch at preno habang nagmamaneho",
+        "en": "Drivers who know how to use the clutch and brake while driving"
+      },
+      {
+        "tl": "Mga drayber na may kaalaman sa pagmimintina ng sasakyan",
+        "en": "Drivers who know how to maintain their vehicle"
+      },
+      {
+        "tl": "Mga drayber na nagpapatuloy sa pagbiyahe kahit na flat ang gulong para maiwasang ma-impound",
+        "en": "Drivers who keep going even with a flat tire to avoid being impounded"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a046",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kung nakakaramdam ka ng pagka-antok habang nagmamaneho, mahalaga na ikaw ay:",
+      "en": "If you feel sleepy while driving, it is important that you:"
+    },
+    "choices": [
+      {
+        "tl": "Magparada sa ligtas na lugar at magpahinga bago magpatuloy",
+        "en": "Park in a safe place and rest before continuing"
+      },
+      {
+        "tl": "Bilisan ang takbo upang makarating nang mabilis sa destinasyon",
+        "en": "Speed up to reach your destination quickly"
+      },
+      {
+        "tl": "Huminto sa pagmamaneho, i-switch ang hazard light at magpahinga",
+        "en": "Stop driving, switch on your hazard lights and rest"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a048",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag papalapit sa isang biglaang pagliko/kurbada, dapat:",
+      "en": "When approaching a sharp turn or curve, you should:"
+    },
+    "choices": [
+      {
+        "tl": "Bagalan ang takbo bago lumiko",
+        "en": "Slow down before turning"
+      },
+      {
+        "tl": "Bilisan ang takbo bago lumiko",
+        "en": "Speed up before turning"
+      },
+      {
+        "tl": "Biglang magpreno habang lumiliko",
+        "en": "Brake suddenly while turning"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a049",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Maiiwasan ang mga road crash kung:",
+      "en": "Road crashes can be avoided if:"
+    },
+    "choices": [
+      {
+        "tl": "Susundin ang mga senyas pangtrapiko at mga alituntunin at regulasyon ng batas trapiko",
+        "en": "Traffic signs and traffic rules and regulations are followed"
+      },
+      {
+        "tl": "Ganap na hindi susundin ang mga batas trapiko",
+        "en": "Traffic laws are completely ignored"
+      },
+      {
+        "tl": "Ang mga drayber ay walang alam sa batas trapiko",
+        "en": "Drivers know nothing about traffic laws"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a050",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Alin sa mga sumusunod ang hindi ligtas na lugar sa pag-overtake/paglusot?",
+      "en": "Which of the following is an unsafe place to overtake?"
+    },
+    "choices": [
+      {
+        "tl": "Kapag papalapit sa paahon na lugar o kurbada",
+        "en": "When approaching an uphill area or a curve"
+      },
+      {
+        "tl": "Sa interseksiyon",
+        "en": "At an intersection"
+      },
+      {
+        "tl": "Lahat ng sagot",
+        "en": "All of the above"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a052",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang pangunahing responsibilidad ng isang drayber sa isang aksidente?",
+      "en": "What is a driver's main responsibility in an accident?"
+    },
+    "choices": [
+      {
+        "tl": "Tulungan ang naaksidente",
+        "en": "Help the people involved"
+      },
+      {
+        "tl": "Tumakbo at magtago",
+        "en": "Run and hide"
+      },
+      {
+        "tl": "Tanungin ang mga biktima ng pagkakakilanlan",
+        "en": "Ask the victims for identification"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a053",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang pinakamasamang mangyayari sa isang away kalsada?",
+      "en": "What is the worst that can happen in a road rage incident?"
+    },
+    "choices": [
+      {
+        "tl": "Kamatayan",
+        "en": "Death"
+      },
+      {
+        "tl": "Mas maraming kaibigan",
+        "en": "More friends"
+      },
+      {
+        "tl": "Refreshment",
+        "en": "Refreshment"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a054",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Bago lumipat ng lane, bukod sa dapat munang sumenyas, tumingin sa mga gilid at rear view mirror, ano pa ang dapat mong gawin?",
+      "en": "Before changing lanes, besides signaling first and checking the sides and rear-view mirror, what else should you do?"
+    },
+    "choices": [
+      {
+        "tl": "Tignan ang mga katabing sasakyan",
+        "en": "Check the vehicles beside you"
+      },
+      {
+        "tl": "Bumusina",
+        "en": "Honk"
+      },
+      {
+        "tl": "Pailawin ang mga headlight",
+        "en": "Turn on the headlights"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a055",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang blind spot ay nasa gawing kanan o kaliwa na hindi mo nakikita sa iyong side mirror. Ano ang dapat mong gawin bago umatras?",
+      "en": "The blind spot is the area to your right or left that you can't see in your side mirror. What should you do before backing up?"
+    },
+    "choices": [
+      {
+        "tl": "Lumingon upang matiyak na walang nakaharang sa daan",
+        "en": "Look back to make sure nothing is blocking the way"
+      },
+      {
+        "tl": "Ipaling nang sagad ang gulong sa kanan bago huminto",
+        "en": "Turn the wheels fully to the right before stopping"
+      },
+      {
+        "tl": "Ipaling nang sagad ang gulong sa kaliwa bago huminto",
+        "en": "Turn the wheels fully to the left before stopping"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a057",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag nasiraan ka ng sasakyan sa daan, ano ang gagawin mo?",
+      "en": "If your vehicle breaks down on the road, what will you do?"
+    },
+    "choices": [
+      {
+        "tl": "Iwan ang sasakyan at tumawag ka ng mekaniko",
+        "en": "Leave the vehicle and call a mechanic"
+      },
+      {
+        "tl": "Pailawin ang hazard warning light at maglagay ng EWD apat na metro man lamang sa likuran ng nakahintong sasakyan",
+        "en": "Turn on the hazard warning lights and place an EWD at least four meters behind the stopped vehicle"
+      },
+      {
+        "tl": "Patayin ang makina at tumawag ng mekaniko",
+        "en": "Turn off the engine and call a mechanic"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a058",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Alin sa mga sumusunod ang maaaring magresulta sa away kalsada?",
+      "en": "Which of the following can lead to road rage?"
+    },
+    "choices": [
+      {
+        "tl": "Pagsunod sa isang sasakyan nang may tamang agwat",
+        "en": "Following a vehicle at a proper distance"
+      },
+      {
+        "tl": "Pag-cut sa mga motorista at pagtutok sa mga ito",
+        "en": "Cutting off other motorists and tailgating them"
+      },
+      {
+        "tl": "Pagbigay daan sa mga motorista para makapag-overtake nang maayos",
+        "en": "Giving way so other motorists can overtake properly"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a059",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang maaaring mangyari kung ang isang drayber ay hindi malampasan ang stress o tensyon?",
+      "en": "What can happen if a driver can't overcome stress or tension?"
+    },
+    "choices": [
+      {
+        "tl": "Tamang paglipat ng lane o pwesto",
+        "en": "Proper lane or position changes"
+      },
+      {
+        "tl": "Maayos na pagpreno",
+        "en": "Smooth braking"
+      },
+      {
+        "tl": "Away sa kalsada",
+        "en": "Road rage"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a060",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang gagawin mo kung ang sumusunod na sasakyan sa iyo ay masyadong nakatutok?",
+      "en": "What will you do if the vehicle behind you is tailgating too closely?"
+    },
+    "choices": [
+      {
+        "tl": "Bilisan pa ang takbo at makipagkarerahan",
+        "en": "Speed up and race them"
+      },
+      {
+        "tl": "Unti-unti mong bagalan ang takbo at senyasan siyang mag-overtake",
+        "en": "Gradually slow down and signal them to overtake"
+      },
+      {
+        "tl": "Biglang magpreno",
+        "en": "Brake suddenly"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-b018",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Paano ka tutugon sa isang sitwasyon kung saan papalapit ka sa garahe sa kanan at kailangan mong tumawid sa bike lane, nang isang mabilis na SUV ay hindi inaasahang ginagamit ang bike lane upang mag-overtake sa iyo?",
+      "en": "How would you respond when you are approaching a garage on the right and need to cross the bike lane, and a fast SUV unexpectedly uses the bike lane to overtake you?"
+    },
+    "choices": [
+      {
+        "tl": "Magbigay daan sa mabilis na SUV",
+        "en": "Give way to the fast SUV"
+      },
+      {
+        "tl": "Magbigay daan sa motorista sa kaliwa",
+        "en": "Give way to the motorist on the left"
+      },
+      {
+        "tl": "Magbigay daan sa mga siklista",
+        "en": "Give way to the cyclists"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b029",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang pag-inom ng mga inuming nakalalasing bago magmaneho ay isa sa mga pangunahing sanhi ng aksidente ng mga sasakyan sapagkat kapag lasing ang isang drayber, siya ay:",
+      "en": "Drinking alcohol before driving is one of the main causes of road accidents because a drunk driver is:"
+    },
+    "choices": [
+      {
+        "tl": "Mayabang, madaldal, wala sa tamang desisyon at hindi makakikilos nang tama at ligtas",
+        "en": "Arrogant, talkative, makes poor decisions and can't act properly and safely"
+      },
+      {
+        "tl": "Kalmado at nakagagawa ng nararapat",
+        "en": "Calm and does what is right"
+      },
+      {
+        "tl": "Matalino, kalmado at nakakakilos nang nararapat o naaayon",
+        "en": "Smart, calm and acts properly"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b047",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kung may nakita kang bola na mula sa likuran ng isang nakaparadang sasakyan sa isang kalye, malamang na may batang sumusunod dito. Ano ang gagawin mo?",
+      "en": "If you see a ball rolling out from behind a parked vehicle on a street, a child is likely following it. What will you do?"
+    },
+    "choices": [
+      {
+        "tl": "Bilisan ang takbo",
+        "en": "Speed up"
+      },
+      {
+        "tl": "Bagalan ang takbo",
+        "en": "Slow down"
+      },
+      {
+        "tl": "Bumusina at panatilihin ang bilis ng takbo",
+        "en": "Honk and keep your speed"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b049",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat mong gawin kung may tumatawid sa isang tawiran na walang senyas trapiko?",
+      "en": "What should you do if someone is crossing at a crosswalk without a traffic signal?"
+    },
+    "choices": [
+      {
+        "tl": "Huminto at hayaang makatawid sa tawiran",
+        "en": "Stop and let them cross"
+      },
+      {
+        "tl": "Huminto at bumusina",
+        "en": "Stop and honk"
+      },
+      {
+        "tl": "Magmaneho nang mabilis at huwag hintaying makatawid ang mga tao",
+        "en": "Drive fast and don't wait for people to cross"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b051",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Anong linya ang dapat mong gamitin sa three-lane na expressway kung ikaw ay nagmamaneho ng kotse?",
+      "en": "Which lane should you use on a three-lane expressway if you are driving a car?"
+    },
+    "choices": [
+      {
+        "tl": "Sa unang lane",
+        "en": "The first lane"
+      },
+      {
+        "tl": "Pangalawang lane",
+        "en": "The second lane"
+      },
+      {
+        "tl": "Pangatlong lane",
+        "en": "The third lane"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b053",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Nagmamaneho ka sa isang kalsada, at ang PWD na naka-wheelchair ay biglang tumawid sa kalsada. Paano mo maiiwasang tamaan ang PWD?",
+      "en": "You are driving and a PWD in a wheelchair suddenly crosses the road. How can you avoid hitting the PWD?"
+    },
+    "choices": [
+      {
+        "tl": "Bilisan ang pagmamaneho",
+        "en": "Drive faster"
+      },
+      {
+        "tl": "Lumipat sa ligtas na lane o lugar upang maiwasan ang PWD",
+        "en": "Move to a safe lane or spot to avoid the PWD"
+      },
+      {
+        "tl": "Maghanda sa paghinto",
+        "en": "Be ready to stop"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b054",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Sino ang mananalo kung ang bawat partido ay hindi malampasan ang stress o tensyon?",
+      "en": "Who wins if neither party can overcome their stress or tension?"
+    },
+    "choices": [
+      {
+        "tl": "Wala, sa agresibo o sa biktima",
+        "en": "No one, neither the aggressor nor the victim"
+      },
+      {
+        "tl": "Opisyal ng adyudikasyon",
+        "en": "The adjudication officer"
+      },
+      {
+        "tl": "Insurance company",
+        "en": "The insurance company"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b055",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag nais mong magpalit o lumipat sa mas mataas na gear upang mas bumilis, at ang isang sasakyan sa kasalungat na direksyon ay mabilis na tumatawid sa iyong linya, ano ang gagawin mo?",
+      "en": "When you want to shift to a higher gear to go faster, and a vehicle from the opposite direction is quickly crossing your lane, what will you do?"
+    },
+    "choices": [
+      {
+        "tl": "Maging alerto, huminto at magbigay daan sa pagtawid ng mga sasakyan",
+        "en": "Be alert, stop and give way to the crossing vehicles"
+      },
+      {
+        "tl": "Igiit ang iyong karapatan sa daan",
+        "en": "Insist on your right of way"
+      },
+      {
+        "tl": "Agad na kumaliwa",
+        "en": "Turn left right away"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b056",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat mong gawin kung ang isang paparating na sasakyan ay napilitang tumawid sa gitnang linya upang hindi mabangga ang isa pang sasakyan na biglang lumipat mula sa kaniyang linya?",
+      "en": "What should you do if an oncoming vehicle is forced to cross the center line to avoid hitting another vehicle that suddenly moved out of its lane?"
+    },
+    "choices": [
+      {
+        "tl": "Huwag itong pansinin sapagkat ikaw ang may karapatan sa daan",
+        "en": "Ignore it because you have the right of way"
+      },
+      {
+        "tl": "Bumusina at buksan ang headlight",
+        "en": "Honk and turn on your headlights"
+      },
+      {
+        "tl": "Maging alisto, maghandang bagalan ang takbo at magbigay ng daan",
+        "en": "Be alert, be ready to slow down and give way"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b057",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang pinakamabisang gawin sa isang tumututok ay:",
+      "en": "The best thing to do with a tailgater is:"
+    },
+    "choices": [
+      {
+        "tl": "Huwag siyang pansinin ngunit huwag siyang hayaang makalayo",
+        "en": "Ignore him but don't let him get away"
+      },
+      {
+        "tl": "Bagalan ang takbo at bigyan daan ang nasa likod",
+        "en": "Slow down and let the vehicle behind you pass"
+      },
+      {
+        "tl": "Bilisan ang takbo at maging alisto sa pagpreno",
+        "en": "Speed up and be alert when braking"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b058",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang bilis ng pagmamaneho sa gabi ay nakasalalay sa:",
+      "en": "Driving speed at night depends on:"
+    },
+    "choices": [
+      {
+        "tl": "Pisikal, tamang kaisipan at kakayahan ng drayber",
+        "en": "The driver's physical and mental condition and ability"
+      },
+      {
+        "tl": "Kaayusan ng sasakyan sa kanyang kabuuan at lagay ng panahon",
+        "en": "The overall condition of the vehicle and the weather"
+      },
+      {
+        "tl": "Lahat ng sagot ay tama",
+        "en": "All of the above"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b059",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag nagpapatakbo ng sasakyan na may ABS, sa pinakamabilis na takbo at kailangan mong biglaang huminto, ano ang dapat mong gawin?",
+      "en": "When driving a vehicle with ABS at top speed and you need to stop suddenly, what should you do?"
+    },
+    "choices": [
+      {
+        "tl": "Biglang magpreno",
+        "en": "Brake suddenly"
+      },
+      {
+        "tl": "Unti-unting magpreno nang may steady pressure",
+        "en": "Brake gradually with steady pressure"
+      },
+      {
+        "tl": "Bombahin ang preno sa pamamagitan ng pagtapak-tapak sa preno",
+        "en": "Pump the brake by stepping on it repeatedly"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b060",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag nasa highway, magpapadaan ang drayber sa:",
+      "en": "On a highway, the driver gives way to:"
+    },
+    "choices": [
+      {
+        "tl": "Mga tumatawid sa tawiran",
+        "en": "People crossing at a crosswalk"
+      },
+      {
+        "tl": "Mga tumatawid sa interseksiyon na may nagtatrapik na traffic enforcer",
+        "en": "People crossing at an intersection with a traffic enforcer"
+      },
+      {
+        "tl": "Mga sasakyang papasok sa highway",
+        "en": "Vehicles entering the highway"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b061",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag nakasabay mo ang isang sasakyang pang-emergency na nakabukas ang sirena, ano ang dapat mong gawin?",
+      "en": "When an emergency vehicle with its siren on is next to you, what should you do?"
+    },
+    "choices": [
+      {
+        "tl": "Harangan ang kanilang daanan at huwag silang padaanin",
+        "en": "Block their way and don't let them pass"
+      },
+      {
+        "tl": "Huwag pansinin",
+        "en": "Ignore it"
+      },
+      {
+        "tl": "Tumabi sa kaliwa o kanan at magbigay daan",
+        "en": "Move to the left or right and give way"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b063",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang mga motorista na mabagal kaysa iba ay dapat na nasa:",
+      "en": "Motorists who are slower than others should be in the:"
+    },
+    "choices": [
+      {
+        "tl": "Lane sa gawing labas o dulong kanan",
+        "en": "Outer or rightmost lane"
+      },
+      {
+        "tl": "Lane sa gitna",
+        "en": "Middle lane"
+      },
+      {
+        "tl": "Lane sa gawing loob o dulong kaliwa",
+        "en": "Inner or leftmost lane"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b064",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag nalampasan na o nakapag-overtake ang isang sasakyan, maaari nang bumalik sa orihinal na linya kung:",
+      "en": "After passing or overtaking a vehicle, you may return to your original lane when:"
+    },
+    "choices": [
+      {
+        "tl": "Bumusina ang drayber na nilampasan mo",
+        "en": "The driver you passed honks"
+      },
+      {
+        "tl": "Natatanaw mo sa rear-view mirror ang sasakyang nilampasan",
+        "en": "You can see the vehicle you passed in your rear-view mirror"
+      },
+      {
+        "tl": "Natatanaw mo sa side-view mirror ang nilampasang sasakyan",
+        "en": "You can see the vehicle you passed in your side-view mirror"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b069",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang ibig sabihin ng senyas kamay na ito?",
+      "en": "What does this hand signal mean?"
+    },
+    "choices": [
+      {
+        "tl": "Kakaliwa",
+        "en": "Turning left"
+      },
+      {
+        "tl": "Kakanan",
+        "en": "Turning right"
+      },
+      {
+        "tl": "Hihinto",
+        "en": "Stopping"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
     "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "sign": "hand-signal-left.svg"
+  },
+  {
+    "id": "tdc-b090",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat mong gawin pagkatapos mag-park at bago bumaba ng sasakyan?",
+      "en": "What should you do after parking and before getting out of the vehicle?"
+    },
+    "choices": [
+      {
+        "tl": "Isara lahat ng mga pintuan",
+        "en": "Close all the doors"
+      },
+      {
+        "tl": "I-switch ang parking brake",
+        "en": "Engage the parking brake"
+      },
+      {
+        "tl": "Bumusina",
+        "en": "Honk"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b094",
+    "category": "ligtas",
+    "status": "published",
+    "stem": {
+      "tl": "Sa pagmamaneho, ang pinakamahalagang pandama na kailangan ng drayber ay:",
+      "en": "In driving, the most important sense a driver needs is:"
+    },
+    "choices": [
+      {
+        "tl": "Pandinig",
+        "en": "Hearing"
+      },
+      {
+        "tl": "Pang-amoy",
+        "en": "Smell"
+      },
+      {
+        "tl": "Paningin",
+        "en": "Sight"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
   }
 ]

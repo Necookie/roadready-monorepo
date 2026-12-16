@@ -65,13 +65,13 @@ function Deck({ bank }: { bank: Bank }) {
       </div>
 
       <div key={`${q.id}-${flipped}`} className={`card p-6 min-h-80 flex flex-col ${flipped ? "flip border-primary bg-primary-soft" : "rise"}`}>
-        {q.sign && <img src={u(`/signs/${q.sign}`)} alt="" width={96} height={96} className="mx-auto mb-4" />}
+        {q.sign && <img src={u(`/signs/${q.sign}`)} alt="" className="mx-auto mb-4 h-28 w-auto" />}
         <p className="text-xl font-bold leading-[26px]">{q.stem[lang]}</p>
         {flipped && (
           <div className="mt-5 pt-5 border-t-2 border-line">
             <p className="text-xs font-bold text-primary-edge">{t("rightAnswer")}</p>
             <p className="text-lg font-bold mt-1">{q.choices[q.answer][lang]}</p>
-            <p className="text-sm text-ink-2 mt-3">{q.explanation[lang]}</p>
+            {q.explanation && <p className="text-sm text-ink-2 mt-3">{q.explanation[lang]}</p>}
           </div>
         )}
       </div>

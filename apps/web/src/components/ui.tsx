@@ -107,7 +107,7 @@ export function LoadingScreen() {
           <span className="w-2/5" style={{ animation: "loadbar 1.2s ease-in-out infinite" }} />
         </div>
         <div className="card mt-8 p-4 flex gap-3 text-left items-center">
-          <img src={u("/signs/yield.svg")} alt="" width={44} height={44} />
+          <img src={u("/signs/give-way.svg")} alt="" width={44} height={44} />
           <div>
             <p className="text-xs font-bold text-primary-edge">{t("tip")}</p>
             <p className="text-sm text-ink-2">{t("tipText")}</p>

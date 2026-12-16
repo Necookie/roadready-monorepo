@@ -36,13 +36,13 @@ export function validate({ categories, exam, questions }) {
     const langs = live ? ["tl", "en"] : ["tl"];
     for (const l of langs) {
       if (!hasText(q.stem?.[l])) err(`stem.${l} is empty`);
-      if (!hasText(q.explanation?.[l])) err(`explanation.${l} is empty`);
+      if (q.explanation && !hasText(q.explanation[l])) err(`explanation.${l} is empty`);
     }
     if (!Array.isArray(q.choices) || q.choices.length < 2 || q.choices.length > 4) err("needs 2 to 4 choices");
     else q.choices.forEach((c, i) => langs.forEach((l) => hasText(c?.[l]) || err(`choices[${i}].${l} is empty`)));
     if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= (q.choices?.length ?? 0)) err("answer index out of range");
     if (q.sign && !existsSync(join(root, "signs", q.sign))) err(`sign file signs/${q.sign} not found`);
-    if (q.status === "published" && !hasText(q.verified)) err("published questions need a verified date");
+    if (q.status === "published" && !hasText(q.source)) err("published questions need a source");
   }
   return errors;
 }

@@ -15,10 +15,10 @@ function SignsView({ bank }: { bank: Bank }) {
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {signs.map((q, i) => (
           <article key={q.id} className="card p-4 flex gap-4 rise" style={{ animationDelay: `${i * 50}ms` }}>
-            <img src={u(`/signs/${q.sign}`)} alt="" width={72} height={72} className="flex-none" />
+            <img src={u(`/signs/${q.sign}`)} alt="" className="flex-none h-20 w-20 object-contain" />
             <div>
               <h2 className="font-bold leading-snug">{q.choices[q.answer][lang]}</h2>
-              <p className="text-sm text-ink-2 mt-1">{q.explanation[lang]}</p>
+              <p className="text-sm text-ink-2 mt-1">{q.choices[q.answer][lang === "tl" ? "en" : "tl"]}</p>
             </div>
           </article>
         ))}

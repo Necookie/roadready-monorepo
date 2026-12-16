@@ -53,23 +53,23 @@ Questions live in `packages/content/questions/<category>.json`:
 
 ```json
 {
-  "id": "sig-stop",
+  "id": "tdc-a001",
   "category": "karatula",
   "status": "draft | sample | published",
   "stem": { "tl": "…", "en": "…" },
   "choices": [{ "tl": "…", "en": "…" }],
   "answer": 0,
-  "explanation": { "tl": "…", "en": "…" },
-  "sign": "stop.svg",
-  "verified": "2026-12-17",
+  "explanation": { "tl": "…", "en": "…" },   // optional
+  "sign": "give-way.svg",
+  "verified": null,
   "source": "…"
 }
 ```
 
 - `draft` questions are left out of the build. `sample` and `published` ship.
-- `published` needs both languages and a `verified` date.
-- Choices are shuffled in the app, so `answer` can be any index.
-- The current 18 questions are **samples** to build against. Replace them with the reworded questions from the approved videos.
+- `published` needs both languages and a `source`.
+- Choices are shown in their stored order (A, B, C), like the real exam.
+- The bank holds 118 questions transcribed from two TDC reviewer videos (Paps Nards, 2024 Parts 1 and 2), with English translations and the signs redrawn as SVG in `packages/content/signs/`.
 
 `packages/content/exam-config.json` holds the exam size, time limit and passing score. The values are placeholders until the official numbers are confirmed.
 

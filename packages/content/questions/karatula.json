@@ -1,212 +1,637 @@
 [
   {
-    "id": "sig-stop",
+    "id": "tdc-a001",
     "category": "karatula",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang ibig sabihin ng karatulang ito?",
-      "en": "What does this sign mean?"
+      "tl": "Ang senyas trapiko na ito ay nangangahulugang magbigay daan.",
+      "en": "This traffic sign means give way."
     },
     "choices": [
       {
-        "tl": "Huminto nang tuluyan bago tumuloy",
-        "en": "Come to a full stop before going on"
+        "tl": "Baligtad na tatsulok",
+        "en": "Upside-down triangle"
       },
       {
-        "tl": "Bagalan lang ang takbo",
-        "en": "Just slow down"
+        "tl": "Patayong tatsulok",
+        "en": "Upright triangle"
       },
       {
-        "tl": "Bawal pumasok",
-        "en": "No entry"
-      },
-      {
-        "tl": "Paradahan",
-        "en": "Parking area"
+        "tl": "Pahalang na tatsulok",
+        "en": "Sideways triangle"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Ang pulang octagon ay STOP. Huminto nang buo sa linya, tumingin sa magkabilang panig, at tumuloy lang kapag ligtas.",
-      "en": "A red octagon means STOP. Stop fully at the line, look both ways, and go only when it is safe."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
-    "sign": "stop.svg"
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "sig-yield",
+    "id": "tdc-a005",
     "category": "karatula",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang dapat mong gawin kapag nakita mo ang karatulang ito?",
-      "en": "What should you do when you see this sign?"
+      "tl": "Tukuyin kung anong senyas ito.",
+      "en": "Identify this sign."
     },
     "choices": [
       {
-        "tl": "Magbigay-daan sa mga sasakyan at taong may karapatan sa daan",
-        "en": "Give way to vehicles and people who have the right of way"
+        "tl": "Papaliit na daan",
+        "en": "Road narrows"
       },
       {
-        "tl": "Huminto kahit walang ibang sasakyan",
-        "en": "Stop even if no other vehicle is around"
+        "tl": "Rotunda",
+        "en": "Roundabout"
       },
       {
-        "tl": "Bilisan para makauna",
-        "en": "Speed up to go first"
+        "tl": "Bawal pumasok ang lahat ng uri ng sasakyan",
+        "en": "No entry for all vehicles"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null,
+    "sign": "roundabout.svg"
+  },
+  {
+    "id": "tdc-a008",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ang puting putol-putol na linya sa kalsadang salubungan ay nangangahulugan na?",
+      "en": "A broken white line on a two-way road means?"
+    },
+    "choices": [
+      {
+        "tl": "Ang paglampas o ang pag-overtake ay maaaring gawin anumang oras",
+        "en": "Passing or overtaking may be done at any time"
       },
       {
-        "tl": "Bumusina bago tumuloy",
-        "en": "Honk before going on"
+        "tl": "Hinihiwalay nito ang pagdaloy ng mga sasakyan sa magkabilang direksyon",
+        "en": "It separates traffic moving in opposite directions"
+      },
+      {
+        "tl": "Talagang hindi pinahihintulot ang pag-cross",
+        "en": "Crossing it is strictly not allowed"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a010",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Tukuyin kung anong senyas ito.",
+      "en": "Identify this sign."
+    },
+    "choices": [
+      {
+        "tl": "Madulas na kalsada",
+        "en": "Slippery road"
+      },
+      {
+        "tl": "Paikot na daan",
+        "en": "Winding road"
+      },
+      {
+        "tl": "May kurbada sa unahan",
+        "en": "Curve ahead"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Ang nakabaligtad na tatsulok ay \"Give Way\". Bagalan at huminto kung kailangan para paunahin ang iba.",
-      "en": "An upside-down triangle means Give Way. Slow down and stop if needed to let others go first."
-    },
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
     "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
-    "sign": "yield.svg"
+    "sign": "slippery-road.svg"
   },
   {
-    "id": "sig-no-entry",
+    "id": "tdc-a012",
     "category": "karatula",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang ibig sabihin ng karatulang ito?",
-      "en": "What does this sign mean?"
+      "tl": "Ang kumikisap-kisap na dilaw na ilaw pantrapiko ay nangangahulugan na?",
+      "en": "A flashing yellow traffic light means?"
     },
     "choices": [
       {
-        "tl": "Bawal pumasok ang sasakyan sa direksyong ito",
-        "en": "Vehicles may not enter in this direction"
+        "tl": "Bagalan ang takbo at dumiretso nang may pag-iingat",
+        "en": "Slow down and proceed with caution"
       },
+      {
+        "tl": "Ikaw ang may higit na karapatan kaysa sa kumikisap-kisap na dilaw na ilaw",
+        "en": "You have more right of way than the flashing yellow light"
+      },
+      {
+        "tl": "May mga sasakyang tatawid mula sa kabila",
+        "en": "Vehicles will cross from the other side"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a013",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ang kulay berdeng ilaw sa isang interseksiyon ay nangangahulugan na?",
+      "en": "A green light at an intersection means?"
+    },
+    "choices": [
+      {
+        "tl": "Pinahihintulutang tumawid sa lahat ng tawiran ang mga tao",
+        "en": "People may cross at all crosswalks"
+      },
+      {
+        "tl": "Hindi pinahihintulutang tumawid sa lahat ng tawiran ang mga tao",
+        "en": "People may not cross at any crosswalk"
+      },
+      {
+        "tl": "Ang mga sasakyan sa kabilang kalsada ay nakahinto",
+        "en": "Vehicles on the other road have stopped"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a014",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang kahulugan ng dobleng linyang dilaw?",
+      "en": "What does a double yellow line mean?"
+    },
+    "choices": [
+      {
+        "tl": "Tumawid nang maingat",
+        "en": "Cross carefully"
+      },
+      {
+        "tl": "Tumawid anumang oras",
+        "en": "Cross at any time"
+      },
+      {
+        "tl": "Ang pagtawid o paglusot ay hindi pinahihintulutan",
+        "en": "Crossing or overtaking is not allowed"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a015",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Kapag papalapit sa interseksiyong may karatulang nagsasabing magbigay daan, kailangang?",
+      "en": "When approaching an intersection with a Give Way sign, you must?"
+    },
+    "choices": [
+      {
+        "tl": "Huminto bago pumasok sa interseksiyon",
+        "en": "Stop before entering the intersection"
+      },
+      {
+        "tl": "Bagalan ang takbo at pagkatapos ay pumasok sa interseksiyon kung ligtas",
+        "en": "Slow down, then enter the intersection when it is safe"
+      },
+      {
+        "tl": "Pumasok agad sa interseksiyon",
+        "en": "Enter the intersection right away"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a016",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Tukuyin kung anong senyas ito.",
+      "en": "Identify this sign."
+    },
+    "choices": [
       {
         "tl": "Bawal mag-U-turn",
         "en": "No U-turn"
       },
       {
-        "tl": "Daan para sa bus lang",
-        "en": "Bus lane only"
+        "tl": "Mapanganib na kaliwang likuan",
+        "en": "Dangerous left turn"
       },
       {
-        "tl": "Dulo ng kalsada",
-        "en": "End of road"
+        "tl": "Mapanganib na kanang likuan",
+        "en": "Dangerous right turn"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Ang pulang bilog na may puting guhit ay \"No Entry\". Karaniwan itong nasa dulo ng one-way na kalsada.",
-      "en": "A red circle with a white bar means No Entry. It usually marks the far end of a one-way street."
-    },
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
     "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
-    "sign": "no-entry.svg"
+    "sign": "no-u-turn.svg"
   },
   {
-    "id": "sig-ped",
+    "id": "tdc-a017",
     "category": "karatula",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang babala ng karatulang ito?",
-      "en": "What does this sign warn you about?"
+      "tl": "Tukuyin ang senyas na ito.",
+      "en": "Identify this sign."
     },
     "choices": [
       {
-        "tl": "May tawiran ng tao sa unahan",
-        "en": "A pedestrian crossing is ahead"
+        "tl": "Tawiran",
+        "en": "Crosswalk"
       },
       {
-        "tl": "Bawal maglakad sa kalsada",
-        "en": "No walking on the road"
+        "tl": "Papalapit sa tawiran",
+        "en": "Approaching a crosswalk"
       },
       {
-        "tl": "May paaralan sa kanan",
-        "en": "A school is on the right"
+        "tl": "Paalala-paaralan",
+        "en": "School zone reminder"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null,
+    "sign": "school-crossing.svg"
+  },
+  {
+    "id": "tdc-a021",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Tukuyin kung anong senyas ito.",
+      "en": "Identify this sign."
+    },
+    "choices": [
+      {
+        "tl": "Bawal bumusina",
+        "en": "No honking"
       },
       {
-        "tl": "Daan para sa tao lang",
-        "en": "Pedestrians only"
+        "tl": "May mga hayop na tumatawid",
+        "en": "Animals crossing"
+      },
+      {
+        "tl": "Mapanganib na likuan",
+        "en": "Dangerous turn"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Babala ito na may tawiran sa unahan. Bagalan at maging handang huminto para sa tumatawid.",
-      "en": "This warns of a crossing ahead. Slow down and be ready to stop for people crossing."
-    },
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
     "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
-    "sign": "pedestrian.svg"
+    "sign": "no-horn.svg"
   },
   {
-    "id": "sig-no-parking",
+    "id": "tdc-a026",
     "category": "karatula",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang ibig sabihin ng karatulang ito?",
-      "en": "What does this sign mean?"
+      "tl": "Kailan ka dapat ganap na huminto?",
+      "en": "When must you come to a full stop?"
     },
     "choices": [
+      {
+        "tl": "Kapag may dilaw na ilaw na kumikisap-kisap",
+        "en": "When there is a flashing yellow light"
+      },
+      {
+        "tl": "Kapag pula ang ilaw trapiko",
+        "en": "When the traffic light is red"
+      },
+      {
+        "tl": "Kapag nasa interseksyon",
+        "en": "When at an intersection"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a029",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Tukuyin kung anong senyas ito.",
+      "en": "Identify this sign."
+    },
+    "choices": [
+      {
+        "tl": "Lalapad ang kalsada sa unahan",
+        "en": "Road widens ahead"
+      },
+      {
+        "tl": "Madulas ang kalsada sa unahan",
+        "en": "Slippery road ahead"
+      },
+      {
+        "tl": "Papaliit na kalsada sa unahan",
+        "en": "Road narrows ahead"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null,
+    "sign": "road-narrows.svg"
+  },
+  {
+    "id": "tdc-a056",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat mong gawin kung nakakita ka ng senyas trapiko na nagsasabing \"Accident Prone Area\"?",
+      "en": "What should you do if you see a traffic sign saying \"Accident Prone Area\"?"
+    },
+    "choices": [
+      {
+        "tl": "Bagalan ang takbo at higit na maging alisto",
+        "en": "Slow down and be more alert"
+      },
+      {
+        "tl": "Bilisan ang takbo",
+        "en": "Speed up"
+      },
+      {
+        "tl": "Bumusina at panatilihin ang normal mong bilis",
+        "en": "Honk and keep your normal speed"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-b026",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang kahulugan ng asul na ilaw trapiko?",
+      "en": "What does a blue traffic light mean?"
+    },
+    "choices": [
+      {
+        "tl": "Walang kulay asul na ilaw trapiko",
+        "en": "There is no blue traffic light"
+      },
+      {
+        "tl": "Nagbibigay impormasyon",
+        "en": "It gives information"
+      },
+      {
+        "tl": "Tumuloy",
+        "en": "Go"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b050",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Maaari bang magmaneho sa mga transition lines sa kalsada?",
+      "en": "Can you drive on the transition lines on the road?"
+    },
+    "choices": [
+      {
+        "tl": "Oo",
+        "en": "Yes"
+      },
+      {
+        "tl": "Hindi",
+        "en": "No"
+      },
+      {
+        "tl": "Oo, kung ang trapiko ay mabigat",
+        "en": "Yes, if traffic is heavy"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b062",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ang ilang karatula ng senyas ay tinatawag na lane use sign. Ang mga ito ay naroon upang gabayan ka sa tamang lane habang papalapit ka sa aktuwal na interseksiyon. Ang mga ito ay kadalasang nakikita:",
+      "en": "Some signs are called lane use signs. They guide you into the right lane as you approach the actual intersection. They are usually seen:"
+    },
+    "choices": [
+      {
+        "tl": "Bago dumating sa interseksiyon",
+        "en": "Before reaching the intersection"
+      },
+      {
+        "tl": "Pagkatapos ng interseksiyon",
+        "en": "After the intersection"
+      },
+      {
+        "tl": "Sa interseksiyon",
+        "en": "At the intersection"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b065",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ayon sa batas, ano ang dapat mong gawin sa sandaling makarating sa isang interseksyon na may senyas na huminto?",
+      "en": "By law, what must you do as soon as you reach an intersection with a stop sign?"
+    },
+    "choices": [
+      {
+        "tl": "Bagalan ang takbo at dumiretso kung ligtas na itong gawin",
+        "en": "Slow down and go straight if it is safe"
+      },
+      {
+        "tl": "Magbigay ng daan kung kinakailangan sa mga paparating na sasakyang nanggagaling sa kaliwa na kakanan",
+        "en": "Give way if needed to oncoming vehicles from the left that are turning right"
+      },
+      {
+        "tl": "Huminto at dumiretso lamang kung ligtas na itong gawin",
+        "en": "Stop, and proceed only when it is safe"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b067",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Saan mo madalas makita ang mga ganitong senyas trapiko?",
+      "en": "Where do you usually see traffic signs like this?"
+    },
+    "choices": [
+      {
+        "tl": "Bago umabot sa tulay",
+        "en": "Before reaching a bridge"
+      },
+      {
+        "tl": "Bago magpalit ng lane",
+        "en": "Before changing lanes"
+      },
+      {
+        "tl": "Sa poste na tawiran ng tao",
+        "en": "On posts at pedestrian crossings"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null,
+    "sign": "chevron-post.svg"
+  },
+  {
+    "id": "tdc-b068",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat mong gawin kung makikita ang karatulang ito?",
+      "en": "What should you do when you see this sign?"
+    },
+    "choices": [
+      {
+        "tl": "Magmabagal at maging handa",
+        "en": "Slow down and be ready"
+      },
+      {
+        "tl": "Bilisan",
+        "en": "Speed up"
+      },
+      {
+        "tl": "Bumusina at ituloy ang bilis",
+        "en": "Honk and keep your speed"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null,
+    "sign": "accident-prone-area.svg"
+  },
+  {
+    "id": "tdc-b089",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang layunin ng rumble strips sa kalsada?",
+      "en": "What is the purpose of rumble strips on the road?"
+    },
+    "choices": [
+      {
+        "tl": "Huminto agad at maghintay ng go signal pagkarating sa interseksyon",
+        "en": "To stop right away and wait for the go signal at the intersection"
+      },
+      {
+        "tl": "Para malaman ang speed parating sa obstruction o intersection",
+        "en": "To warn you to watch your speed before an obstruction or intersection"
+      },
+      {
+        "tl": "Para mas agresibo",
+        "en": "To be more aggressive"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b091",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang ibig sabihin ng nakapintang dilaw?",
+      "en": "What does a curb painted yellow mean?"
+    },
+    "choices": [
+      {
+        "tl": "Bawal ang magbaba at magsakay",
+        "en": "No loading and unloading"
+      },
       {
         "tl": "Bawal pumarada",
         "en": "No parking"
       },
       {
-        "tl": "Bawal huminto kahit sandali",
-        "en": "No stopping at any time"
-      },
-      {
-        "tl": "Paradahan ng motor",
-        "en": "Motorcycle parking"
-      },
-      {
-        "tl": "Bawal bumusina",
-        "en": "No honking"
+        "tl": "Bawal maghintay",
+        "en": "No waiting"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Ang asul na bilog na may pulang guhit na pahilis ay \"No Parking\". Puwede kang huminto sandali para magbaba o magsakay, pero bawal iwan ang sasakyan.",
-      "en": "A blue circle with one red diagonal bar means No Parking. You may stop briefly to load or unload, but you may not leave the vehicle."
-    },
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
     "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
-    "sign": "no-parking.svg"
+    "sign": "yellow-curb.svg"
   },
   {
-    "id": "sig-speed-60",
+    "id": "tdc-b092",
     "category": "karatula",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang sinasabi ng karatulang ito?",
-      "en": "What does this sign tell you?"
+      "tl": "Tukuyin kung anong senyas ito.",
+      "en": "Identify this sign."
     },
     "choices": [
       {
-        "tl": "Hanggang 60 km/h lang ang pinakamabilis na takbo",
-        "en": "The top speed allowed is 60 km/h"
+        "tl": "Dapat kang magbigay daan",
+        "en": "You must give way"
       },
       {
-        "tl": "Dapat tumakbo nang hindi bababa sa 60 km/h",
-        "en": "You must drive at least 60 km/h"
+        "tl": "Ikaw ay may karapatan sa daan",
+        "en": "You have the right of way"
       },
       {
-        "tl": "60 metro pa bago ang liko",
-        "en": "60 meters to the next turn"
-      },
-      {
-        "tl": "Ruta bilang 60",
-        "en": "Route number 60"
+        "tl": "Early warning device",
+        "en": "Early warning device"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Ang puting bilog na may pulang gilid at numero ay speed limit. Huwag lumampas sa nakasulat na bilis.",
-      "en": "A white circle with a red border and a number is a speed limit. Do not go faster than the number shown."
-    },
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
     "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source.",
-    "sign": "speed-60.svg"
+    "sign": "give-way.svg"
+  },
+  {
+    "id": "tdc-b093",
+    "category": "karatula",
+    "status": "published",
+    "stem": {
+      "tl": "Tukuyin kung anong senyas ito.",
+      "en": "Identify this sign."
+    },
+    "choices": [
+      {
+        "tl": "Bilis ng pagtakbo upang maiwasan ang trapik",
+        "en": "Speed to avoid traffic"
+      },
+      {
+        "tl": "Distansiya ng susunod na interseksyon ay 30 km",
+        "en": "The next intersection is 30 km away"
+      },
+      {
+        "tl": "Hanggang 30 kph lang ang bilis ng pagtakbo",
+        "en": "Maximum speed is 30 kph"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null,
+    "sign": "speed-30.svg"
   }
 ]

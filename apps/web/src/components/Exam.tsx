@@ -1,6 +1,6 @@
 import { u } from "../lib/paths";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { shuffle, shuffled, type Bank } from "../lib/bank";
+import { inOrder, shuffle, type Bank } from "../lib/bank";
 import { useT } from "../lib/i18n";
 import { saveExam, useStore, type ExamRecord } from "../lib/store";
 import { Mark, QuestionView } from "./Question";
@@ -49,7 +49,7 @@ function SetupView({ bank }: { bank: Bank }) {
       id: now.toString(36),
       startedAt: now,
       deadline: now + bank.exam.timeLimitMinutes * 60_000,
-      items: shuffle(picked).map((q) => ({ id: q.id, order: shuffled(q.choices.length) })),
+      items: shuffle(picked).map((q) => ({ id: q.id, order: inOrder(q.choices.length) })),
       picks: {},
       current: 0,
     });
@@ -182,7 +182,7 @@ function RunView({ bank }: { bank: Bank }) {
     const onKey = (e: KeyboardEvent) => {
       if (!session || e.metaKey || e.ctrlKey || e.altKey) return;
       const it = session.items[session.current];
-      const n = Number(e.key);
+      const n = Number(e.key) || "abcd".indexOf(e.key.toLowerCase()) + 1;
       if (n >= 1 && n <= it.order.length) update((s) => ({ ...s, picks: { ...s.picks, [it.id]: it.order[n - 1] } }));
       if (e.key === "ArrowRight") update((s) => ({ ...s, current: Math.min(s.items.length - 1, s.current + 1) }));
       if (e.key === "ArrowLeft") update((s) => ({ ...s, current: Math.max(0, s.current - 1) }));
@@ -399,7 +399,7 @@ function ResultView({ bank }: { bank: Bank }) {
                     <p className="text-good-ink">
                       <span className="font-bold">{t("rightAnswer")}:</span> {q.choices[q.answer][lang]}
                     </p>
-                    <p className="text-ink-2">{q.explanation[lang]}</p>
+                    {q.explanation && <p className="text-ink-2">{q.explanation[lang]}</p>}
                   </div>
                 </details>
               );

@@ -1,138 +1,808 @@
 [
   {
-    "id": "law-ra4136",
+    "id": "tdc-a002",
     "category": "batas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang pangunahing batas sa trapiko at transportasyon sa Pilipinas?",
-      "en": "What is the main land transportation and traffic law in the Philippines?"
+      "tl": "Sino ang propesyonal na drayber?",
+      "en": "Who is a professional driver?"
     },
     "choices": [
       {
-        "tl": "RA 4136, Land Transportation and Traffic Code",
-        "en": "RA 4136, the Land Transportation and Traffic Code"
+        "tl": "Isang eksperto at ekspiryensado sa pagmamaneho",
+        "en": "An expert and experienced driver"
       },
       {
-        "tl": "RA 10913",
-        "en": "RA 10913"
+        "tl": "Sinumang drayber na nakakapagmaneho ng isang uri ng sasakyang de-motor",
+        "en": "Any driver who can drive one type of motor vehicle"
       },
       {
-        "tl": "RA 8750",
-        "en": "RA 8750"
-      },
-      {
-        "tl": "RA 10054",
-        "en": "RA 10054"
+        "tl": "Sinumang drayber na may kwalipikasyong magmaneho ng pribado o paupahang sasakyang de-motor",
+        "en": "Any driver qualified to drive a private or for-hire motor vehicle"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Ang RA 4136 ang batayang batas para sa pagpaparehistro, lisensya at mga patakaran sa kalsada.",
-      "en": "RA 4136 is the base law for vehicle registration, licensing and road rules."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "law-documents",
+    "id": "tdc-a004",
     "category": "batas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang dapat mong dala kapag nagmamaneho?",
-      "en": "What must you carry while driving?"
+      "tl": "Alin sa mga sumusunod na pahayag ang totoo?",
+      "en": "Which of the following statements is true?"
     },
     "choices": [
       {
-        "tl": "Lisensya at OR/CR ng sasakyan",
-        "en": "Your license and the vehicle's OR/CR"
+        "tl": "Ang isang may hawak na DL na may awtoridad na magmaneho ng manual transmission (MT) ay hindi pinapayagan na magmaneho ng sasakyan na automatic transmission (AT)",
+        "en": "A DL holder authorized to drive manual transmission (MT) is not allowed to drive an automatic transmission (AT) vehicle"
       },
       {
-        "tl": "Kahit anong ID na may litrato",
-        "en": "Any photo ID"
+        "tl": "Ang drayber na may hawak na lisensya para sa automatic na sasakyan ay pwedeng magmaneho ng sasakyang manual",
+        "en": "A driver licensed for automatic vehicles may drive a manual vehicle"
       },
       {
-        "tl": "Birth certificate",
-        "en": "Your birth certificate"
-      },
-      {
-        "tl": "Wala, basta kilala ka ng enforcer",
-        "en": "Nothing, as long as the enforcer knows you"
+        "tl": "Ang drayber na may hawak ng lisensya para sa manual transmission ay maaaring magmaneho ng may automatic na transmission",
+        "en": "A driver licensed for manual transmission may drive an automatic transmission vehicle"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Dalhin ang lisensya mo at ang OR/CR (Official Receipt at Certificate of Registration) ng sasakyan.",
-      "en": "Carry your license and the vehicle's OR/CR (Official Receipt and Certificate of Registration)."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "law-intersection",
+    "id": "tdc-a007",
     "category": "batas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Sabay kayong dumating ng isa pang sasakyan sa interseksyon na walang ilaw o karatula. Sino ang uunahin?",
-      "en": "You and another vehicle reach an intersection with no lights or signs at the same time. Who goes first?"
+      "tl": "Ano ang pangunahing layunin ng mga batas, alituntunin at regulasyong pangtrapiko?",
+      "en": "What is the main purpose of traffic laws, rules and regulations?"
     },
     "choices": [
       {
-        "tl": "Ang sasakyang nasa kanan mo",
-        "en": "The vehicle on your right"
+        "tl": "Upang kumita ng pera ang pamahalaan",
+        "en": "So the government can earn money"
       },
       {
-        "tl": "Ang sasakyang nasa kaliwa mo",
-        "en": "The vehicle on your left"
+        "tl": "Disiplinahin ang mga motorista",
+        "en": "To discipline motorists"
       },
       {
-        "tl": "Kung sino ang mas malaki",
-        "en": "Whichever is bigger"
-      },
-      {
-        "tl": "Kung sino ang unang bumusina",
-        "en": "Whoever honks first"
+        "tl": "Magkaroon ng maayos na galaw ang mga sasakyan at ang mga tumatawid sa kalsada",
+        "en": "To keep vehicles and people crossing the road moving in an orderly way"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Sa RA 4136, ang nasa kaliwa ang magbibigay-daan sa sasakyang nasa kanan kapag halos sabay ang dating.",
-      "en": "Under RA 4136, the driver on the left gives way to the vehicle on the right when both arrive at about the same time."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "law-overtake",
+    "id": "tdc-a009",
     "category": "batas",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Saan bawal mag-overtake?",
-      "en": "Where is overtaking not allowed?"
+      "tl": "Maaari ka bang magmaneho ng motorsiklo kung ang iyong lisensya ay may DL Code B?",
+      "en": "Can you drive a motorcycle if your license has DL Code B?"
     },
     "choices": [
       {
-        "tl": "Sa kurbada o paakyat na hindi tanaw ang unahan",
-        "en": "On a curve or hill where you cannot see ahead"
+        "tl": "Oo",
+        "en": "Yes"
       },
       {
-        "tl": "Sa diretsong kalsada na malinaw ang unahan",
-        "en": "On a straight road with a clear view ahead"
+        "tl": "Hindi, maliban kung pinahintulutan ng traffic enforcer",
+        "en": "No, unless a traffic enforcer allows it"
       },
       {
-        "tl": "Kapag walang paparating na sasakyan",
-        "en": "When there is no oncoming traffic"
+        "tl": "Hindi",
+        "en": "No"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a011",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Maaari bang bigyan ng 10 taon na lisensya ang isang drayber kung ito ay mayroong huli o traffic violation?",
+      "en": "Can a driver with a traffic violation be given a 10-year license?"
+    },
+    "choices": [
+      {
+        "tl": "Hindi",
+        "en": "No"
       },
       {
-        "tl": "Sa highway na may dalawang lane sa iisang direksyon",
-        "en": "On a highway with two lanes going the same way"
+        "tl": "Oo",
+        "en": "Yes"
+      },
+      {
+        "tl": "Oo, kung ang penalty ay nabayaran labinlimang araw bago mag-renew",
+        "en": "Yes, if the penalty was paid fifteen days before renewal"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Bawal mag-overtake kung hindi mo tanaw ang daan sa unahan, gaya ng sa kurbada, paakyat, interseksyon at tawiran.",
-      "en": "Do not overtake where you cannot see the road ahead, such as on curves, hills, intersections and crossings."
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a018",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang tamang edad upang magkaroon ng lisensya?",
+      "en": "What is the right age to get a driver's license?"
     },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "choices": [
+      {
+        "tl": "16 years old",
+        "en": "16 years old"
+      },
+      {
+        "tl": "17 years old",
+        "en": "17 years old"
+      },
+      {
+        "tl": "20 years old",
+        "en": "20 years old"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a019",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Pinahihintulutan ang pagparada kung ang sasakyan ay?",
+      "en": "Parking is allowed if the vehicle is?"
+    },
+    "choices": [
+      {
+        "tl": "Lampas 4 na metro sa boka-insendiyo (fire hydrant)",
+        "en": "More than 4 meters from a fire hydrant"
+      },
+      {
+        "tl": "Nasa loob ng 3 metro ng interseksiyon ng mga linyang kurbada",
+        "en": "Within 3 meters of an intersection of curb lines"
+      },
+      {
+        "tl": "Nasa interseksyon",
+        "en": "At an intersection"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a020",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang lisensiya ay nagpapahintulot sa drayber na magmaneho ng:",
+      "en": "A driver's license allows the driver to drive:"
+    },
+    "choices": [
+      {
+        "tl": "Anumang uri ng sasakyang de-motor",
+        "en": "Any type of motor vehicle"
+      },
+      {
+        "tl": "Mga sasakyan lamang na nakatakda sa lisensiya",
+        "en": "Only the vehicles stated on the license"
+      },
+      {
+        "tl": "Mga pampublikong sasakyan",
+        "en": "Public vehicles"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a024",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Kailan mo maaaring ipahiram ang iyong lisensya?",
+      "en": "When may you lend your license?"
+    },
+    "choices": [
+      {
+        "tl": "Hindi maaari kahit kailan",
+        "en": "Never"
+      },
+      {
+        "tl": "Sa indibidwal na nag-aaral magmaneho",
+        "en": "To someone learning to drive"
+      },
+      {
+        "tl": "Sa oras ng kagipitan o emergency",
+        "en": "In an emergency"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a025",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Saan dapat ilagay ang plaka ng isang sasakyan?",
+      "en": "Where should a vehicle's license plates be placed?"
+    },
+    "choices": [
+      {
+        "tl": "Isa sa harap at isa sa likod ng sasakyan",
+        "en": "One at the front and one at the back of the vehicle"
+      },
+      {
+        "tl": "Dalawa sa harap",
+        "en": "Two at the front"
+      },
+      {
+        "tl": "Isa sa harap na windshield at isa sa likurang salamin",
+        "en": "One on the windshield and one on the rear window"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a028",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Maaari bang gamitin sa pampublikong daan ang motorsiklo kung ito ay wala pang rehistro?",
+      "en": "Can a motorcycle be used on public roads if it is not yet registered?"
+    },
+    "choices": [
+      {
+        "tl": "Hindi",
+        "en": "No"
+      },
+      {
+        "tl": "Oo",
+        "en": "Yes"
+      },
+      {
+        "tl": "Oo, kung ang pagbiyahe ay may pahintulot ang dealer nito",
+        "en": "Yes, if the trip is authorized by its dealer"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a030",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ilang taon ang maaaring ibigay na lisensya sa isang drayber na walang traffic violation?",
+      "en": "How long a license can be given to a driver with no traffic violations?"
+    },
+    "choices": [
+      {
+        "tl": "5 years validity",
+        "en": "5 years validity"
+      },
+      {
+        "tl": "10 years validity",
+        "en": "10 years validity"
+      },
+      {
+        "tl": "15 years validity",
+        "en": "15 years validity"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a040",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Maaari bang pahintulutan ng drayber ang siklista na sumabit sa kanyang sasakyan?",
+      "en": "Can a driver allow a cyclist to hold on to his vehicle?"
+    },
+    "choices": [
+      {
+        "tl": "Hindi, lalo at walang permiso sa traffic enforcer",
+        "en": "No, especially without a traffic enforcer's permission"
+      },
+      {
+        "tl": "Hindi, maaaring magka-aksidente",
+        "en": "No, it could cause an accident"
+      },
+      {
+        "tl": "Hindi",
+        "en": "No"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a041",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Kailan mo dapat sundin ang batas trapiko?",
+      "en": "When must you follow traffic laws?"
+    },
+    "choices": [
+      {
+        "tl": "Kung umiiwas sa isang enforcer",
+        "en": "When avoiding an enforcer"
+      },
+      {
+        "tl": "Habang nagpaparada",
+        "en": "While parking"
+      },
+      {
+        "tl": "Habang nasa manibela",
+        "en": "While behind the wheel"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-a047",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang pangunahing layunin ng regular na pag-inspeksiyon ng isang sasakyan?",
+      "en": "What is the main purpose of a vehicle's regular inspection?"
+    },
+    "choices": [
+      {
+        "tl": "Para siyasatin ang mga numero ng chassis at motor ng sasakyan",
+        "en": "To check the vehicle's chassis and engine numbers"
+      },
+      {
+        "tl": "Para tingnan ang kaayusan ng sasakyan",
+        "en": "To check the vehicle's condition"
+      },
+      {
+        "tl": "Para tingnan ang pagganap ng drayber sa kanyang pagmamaneho",
+        "en": "To check the driver's driving performance"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
+  },
+  {
+    "id": "tdc-b020",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Kailan maaaring hindi gumamit ng child restraint system ang isang bata?",
+      "en": "When may a child not use a child restraint system?"
+    },
+    "choices": [
+      {
+        "tl": "Kung ang bata ay mahuhuli sa kanyang iskedyul sa ospital",
+        "en": "If the child is late for a hospital appointment"
+      },
+      {
+        "tl": "Kung ang bata ay papunta sa eskwelahan",
+        "en": "If the child is going to school"
+      },
+      {
+        "tl": "Kung ang bata ay nangangailangan ng agarang lunas o medikal",
+        "en": "If the child needs urgent medical care"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b025",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ang mga nagmamaneho ng motorsiklo ay dapat na laging isinasaalang-alang ang lubos na pag-iingat at kaligtasan. Kaya kailangan nilang magsuot ng:",
+      "en": "Motorcycle riders must always be very careful and safe. So they must wear a:"
+    },
+    "choices": [
+      {
+        "tl": "Sombrero o guwantes ng pulis",
+        "en": "Hat or police gloves"
+      },
+      {
+        "tl": "Helmet na pang-construction",
+        "en": "Construction helmet"
+      },
+      {
+        "tl": "Naaangkop at aprubadong pang-motorsiklong helmet",
+        "en": "Proper, approved motorcycle helmet"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b052",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "May pananagutan ba ang isang drayber na nagkaroon ng pagkakataon na maiwasan ang isang aksidente sa kalsada ngunit hindi niya ito ginawa?",
+      "en": "Is a driver liable if he had the chance to avoid a road accident but didn't?"
+    },
+    "choices": [
+      {
+        "tl": "Oo",
+        "en": "Yes"
+      },
+      {
+        "tl": "Hindi",
+        "en": "No"
+      },
+      {
+        "tl": "Wala sa nabanggit",
+        "en": "None of the above"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b076",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ayon sa Children's Safety on Motorcycles Act, ang isang batang wala pang 18 taong gulang ay hindi maaaring sumakay ng motorsiklo sa mga pampublikong kalsada maliban kung:",
+      "en": "Under the Children's Safety on Motorcycles Act, a child under 18 may not ride a motorcycle on public roads unless:"
+    },
+    "choices": [
+      {
+        "tl": "Ang bata ay komportable na maabot nang kanyang mga paa ang foot peg ng motorsiklo, ang kanyang mga kamay ay maaaring masalikop ang katawan ng drayber, at siya ay may suot na karaniwang proteksiyon na helmet",
+        "en": "The child's feet can comfortably reach the motorcycle's foot pegs, the child's arms can reach around the driver's waist, and the child wears a standard protective helmet"
+      },
+      {
+        "tl": "Nasa maraming mga sasakyang mabibilis o ang pinataw na pinakamabilis na takbo ay lagpas sa 60 kph",
+        "en": "There are many fast vehicles or the speed limit is over 60 kph"
+      },
+      {
+        "tl": "Ang drayber ay pwedeng mayakap ang baywang ng batang nakaupo sa harapan ng drayber at ang bata ay nakasuot ng karaniwang helmet",
+        "en": "The driver can hug the waist of the child seated in front and the child wears a standard helmet"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b078",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Anong klaseng helmet ang dapat gamitin ng rider ng motorsiklo?",
+      "en": "What kind of helmet must a motorcycle rider use?"
+    },
+    "choices": [
+      {
+        "tl": "Standard motorcycle helmet na sumunod sa regulasyon ng LTO",
+        "en": "A standard motorcycle helmet that meets LTO regulations"
+      },
+      {
+        "tl": "Standard motorcycle helmet na sumunod sa panuntunan ng DENR",
+        "en": "A standard motorcycle helmet that meets DENR rules"
+      },
+      {
+        "tl": "Standard motorcycle helmet na naaayon sa panuntunan ng DTI",
+        "en": "A standard motorcycle helmet that meets DTI standards"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b079",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Kailan dapat gamitin ng drayber ang kanyang helmet?",
+      "en": "When must the driver wear his helmet?"
+    },
+    "choices": [
+      {
+        "tl": "Sa mahaba o maiksing biyahe",
+        "en": "On long or short trips"
+      },
+      {
+        "tl": "Para sa mahaba o maigsing biyahe at anumang uri ng kalsada",
+        "en": "On long or short trips and on any kind of road"
+      },
+      {
+        "tl": "Para sa pangkalahatang kalsada lamang",
+        "en": "On national roads only"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b080",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Maaari bang gamitin ang isang child restraint system kung ito ay expired na kahit maayos pa ang kondisyon?",
+      "en": "Can an expired child restraint system be used if it is still in good condition?"
+    },
+    "choices": [
+      {
+        "tl": "Oo",
+        "en": "Yes"
+      },
+      {
+        "tl": "Hindi",
+        "en": "No"
+      },
+      {
+        "tl": "Oo, basta't ito ay pinapayagan ng traffic enforcer",
+        "en": "Yes, as long as a traffic enforcer allows it"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b081",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang taas ng isang bata upang ito ay hindi na kailangang gumamit ng child restraint system?",
+      "en": "How tall must a child be to no longer need a child restraint system?"
+    },
+    "choices": [
+      {
+        "tl": "100 sentimetro pataas",
+        "en": "100 centimeters and up"
+      },
+      {
+        "tl": "150 sentimetro pataas",
+        "en": "150 centimeters and up"
+      },
+      {
+        "tl": "180 sentimetro pataas",
+        "en": "180 centimeters and up"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b082",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Anong edad maaaring sumakay sa harapan ang isang bata na naaayon sa RA 11229?",
+      "en": "Under RA 11229, from what age may a child ride in the front seat?"
+    },
+    "choices": [
+      {
+        "tl": "12 taong gulang pataas",
+        "en": "12 years old and up"
+      },
+      {
+        "tl": "16 na taon",
+        "en": "16 years old"
+      },
+      {
+        "tl": "18 na taon pataas",
+        "en": "18 years old and up"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b083",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ilang pulgada maaaring maglagay ng telepono mula sa dashboard ng sasakyan?",
+      "en": "How many inches from the dashboard may a phone be mounted?"
+    },
+    "choices": [
+      {
+        "tl": "Dalawang pulgada",
+        "en": "Two inches"
+      },
+      {
+        "tl": "Apat na pulgada",
+        "en": "Four inches"
+      },
+      {
+        "tl": "Anim na pulgada",
+        "en": "Six inches"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b084",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang pangunahing layunin ng batas patungkol sa paggamit ng seat belt?",
+      "en": "What is the main purpose of the seat belt law?"
+    },
+    "choices": [
+      {
+        "tl": "Upang mapigil ang isang drayber na masangkot sa away kalsada",
+        "en": "To stop a driver from getting into road rage"
+      },
+      {
+        "tl": "Para kumpletuhin ang practical driving course",
+        "en": "To complete the practical driving course"
+      },
+      {
+        "tl": "Para sa seguridad ng mga pasahero at mga drayber",
+        "en": "For the safety of passengers and drivers"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b085",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Kailan mo kailangan dapat gamitin ang seat belt?",
+      "en": "When must you use your seat belt?"
+    },
+    "choices": [
+      {
+        "tl": "Kung magmamaneho sa malalaking pampublikong daan",
+        "en": "When driving on big public roads"
+      },
+      {
+        "tl": "Kung nagmamaneho ng 10 kph pataas",
+        "en": "When driving at 10 kph and above"
+      },
+      {
+        "tl": "Bago umabante",
+        "en": "Before moving forward"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b086",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang mga kailangan para sa pagpaparehistro ng sasakyan?",
+      "en": "What is required to register a vehicle?"
+    },
+    "choices": [
+      {
+        "tl": "Anti-carnapping clearance",
+        "en": "Anti-carnapping clearance"
+      },
+      {
+        "tl": "Inspeksiyon ng sasakyan at emission test sa LTO",
+        "en": "Vehicle inspection and emission test at the LTO"
+      },
+      {
+        "tl": "District Traffic Enforcement Clearance",
+        "en": "District Traffic Enforcement Clearance"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b087",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat na kulay ng ilaw ng preno?",
+      "en": "What color must brake lights be?"
+    },
+    "choices": [
+      {
+        "tl": "Puti",
+        "en": "White"
+      },
+      {
+        "tl": "Kumikinang na pula",
+        "en": "Bright red"
+      },
+      {
+        "tl": "Dilaw",
+        "en": "Yellow"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b088",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat na kulay ng headlight?",
+      "en": "What color must headlights be?"
+    },
+    "choices": [
+      {
+        "tl": "Kahit anong kulay ay maaari",
+        "en": "Any color"
+      },
+      {
+        "tl": "Pula",
+        "en": "Red"
+      },
+      {
+        "tl": "Puti o dilawang puti",
+        "en": "White or yellowish white"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b095",
+    "category": "batas",
+    "status": "published",
+    "stem": {
+      "tl": "Ayon sa R.A. 8750, ang mga bata ay dapat nakaupo sa aprobadong child restraint kung sila ay:",
+      "en": "Under R.A. 8750, children must sit in an approved child restraint if they are:"
+    },
+    "choices": [
+      {
+        "tl": "10 taong gulang",
+        "en": "10 years old"
+      },
+      {
+        "tl": "6 na taong gulang at pababa",
+        "en": "6 years old and below"
+      },
+      {
+        "tl": "7 taong gulang",
+        "en": "7 years old"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
   }
 ]

@@ -28,7 +28,7 @@ export function QuestionView({ q, lang, order, picked, revealed, onPick }: Props
       <h2 className="text-xl leading-[26px] font-bold">{q.stem[lang]}</h2>
       {q.sign && (
         <div className="card mt-4 p-5 grid place-items-center">
-          <img src={u(`/signs/${q.sign}`)} alt="" width={120} height={120} />
+          <img src={u(`/signs/${q.sign}`)} alt="" className="h-36 w-auto max-w-full" />
         </div>
       )}
       <div className="mt-5 flex flex-col gap-2.5" role="radiogroup">
@@ -47,7 +47,7 @@ export function QuestionView({ q, lang, order, picked, revealed, onPick }: Props
               onClick={() => onPick(i)}
             >
               <span className="kbd" aria-hidden="true">
-                {pos + 1}
+                {"ABCD"[pos]}
               </span>
               <span className="flex-1">{q.choices[i][lang]}</span>
               {state === "correct" && <Mark ok />}

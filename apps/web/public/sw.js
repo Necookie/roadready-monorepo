@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION when files in /public change.
-const VERSION = "rr-2026-12-17";
+const VERSION = "rr-2026-12-17b";
 const CORE = [
   "/",
   "/review/",

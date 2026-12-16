@@ -1,138 +1,418 @@
 [
   {
-    "id": "pen-distracted",
+    "id": "tdc-a006",
     "category": "multa",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Anong batas ang nagbabawal sa paggamit ng cellphone habang nagmamaneho?",
-      "en": "Which law bans using a phone while driving?"
+      "tl": "Ilang araw dapat asikasuhin sa LTO ang paglabag sa batas trapiko?",
+      "en": "Within how many days must a traffic violation be settled at the LTO?"
     },
     "choices": [
       {
-        "tl": "RA 10913, Anti-Distracted Driving Act",
-        "en": "RA 10913, the Anti-Distracted Driving Act"
+        "tl": "Sa loob ng 15 araw",
+        "en": "Within 15 days"
       },
       {
-        "tl": "RA 10586",
-        "en": "RA 10586"
+        "tl": "Sa loob ng 10 araw",
+        "en": "Within 10 days"
       },
       {
-        "tl": "RA 11229",
-        "en": "RA 11229"
-      },
-      {
-        "tl": "RA 4136",
-        "en": "RA 4136"
+        "tl": "Sa loob ng 30 araw",
+        "en": "Within 30 days"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Ipinagbabawal ng RA 10913 ang pag-text, pagtawag at paggamit ng gadget habang nagmamaneho, pati habang nakahinto sa trapiko.",
-      "en": "RA 10913 bans texting, calling and using gadgets while driving, including while stopped in traffic."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "pen-drunk",
+    "id": "tdc-a022",
     "category": "multa",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Anong batas ang nagpaparusa sa pagmamaneho nang lasing o nakadroga?",
-      "en": "Which law penalizes driving drunk or on drugs?"
+      "tl": "Maaaring isuspinde ang rehistro ng sasakyan kung ito ay:",
+      "en": "A vehicle's registration may be suspended if:"
     },
     "choices": [
       {
-        "tl": "RA 10586, Anti-Drunk and Drugged Driving Act",
-        "en": "RA 10586, the Anti-Drunk and Drugged Driving Act"
+        "tl": "Kung ang sasakyan ay maayos na nakapasa sa inspeksyon",
+        "en": "The vehicle passed inspection"
       },
       {
-        "tl": "RA 10913",
-        "en": "RA 10913"
+        "tl": "Ang sasakyan ay hindi kaaya-aya",
+        "en": "The vehicle is unsightly"
       },
       {
-        "tl": "RA 8750",
-        "en": "RA 8750"
-      },
-      {
-        "tl": "RA 10054",
-        "en": "RA 10054"
+        "tl": "Ang sasakyan ay hindi rehistrado sa nagmamaneho sa oras ng pagkahuli nito",
+        "en": "The vehicle is not registered to the person driving it when caught"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Sa ilalim ng RA 10586, maaaring ipa-test ang driver at maparusahan kapag lasing o nakadroga habang nagmamaneho.",
-      "en": "Under RA 10586, drivers can be tested and penalized for driving drunk or on drugs."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer Updated (2024) Part 1",
+    "verified": null
   },
   {
-    "id": "pen-helmet",
+    "id": "tdc-b015",
     "category": "multa",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Ano ang hinihingi ng RA 10054 sa mga nakamotorsiklo?",
-      "en": "What does RA 10054 require of motorcycle riders?"
+      "tl": "Ang mga tuntunin at regulasyon ng LTO ay nagbabawal sa mga drayber ng mga public utility vehicle na:",
+      "en": "LTO rules and regulations prohibit public utility vehicle drivers from:"
     },
     "choices": [
       {
-        "tl": "Standard na helmet para sa driver at angkas",
-        "en": "A standard helmet for the rider and the back rider"
+        "tl": "Sumingil ng labis na pamasahe at magkaroon ng mabilis na metro ng taxi",
+        "en": "Overcharging fares and having a fast taxi meter"
       },
       {
-        "tl": "Helmet para sa driver lang",
-        "en": "A helmet for the rider only"
+        "tl": "Cutting trip o wala sa ipinahihintulot na linya/ruta",
+        "en": "Cutting trips or going off their authorized line/route"
       },
       {
-        "tl": "Reflector vest tuwing gabi",
-        "en": "A reflective vest at night"
-      },
-      {
-        "tl": "Lisensya ng angkas",
-        "en": "A license for the back rider"
+        "tl": "Lahat ng sagot ay tama",
+        "en": "All of the above"
       }
     ],
-    "answer": 0,
-    "explanation": {
-      "tl": "Ang RA 10054 (Motorcycle Helmet Act) ay nag-uutos na naka-standard na helmet ang driver at ang angkas.",
-      "en": "RA 10054 (Motorcycle Helmet Act) requires both the rider and the back rider to wear a standard helmet."
-    },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
   },
   {
-    "id": "pen-seatbelt",
+    "id": "tdc-b016",
     "category": "multa",
-    "status": "sample",
+    "status": "published",
     "stem": {
-      "tl": "Anong batas ang nag-uutos ng paggamit ng seatbelt?",
-      "en": "Which law requires the use of seat belts?"
+      "tl": "Ano ang magiging kaparusahan kung ang isang drayber ay nahatulan ng korte na gumawa ng krimen habang nagmamaneho?",
+      "en": "What is the penalty if a driver is convicted by a court of committing a crime while driving?"
     },
     "choices": [
       {
-        "tl": "RA 8750, Seat Belts Use Act",
-        "en": "RA 8750, the Seat Belts Use Act"
+        "tl": "Multa at habambuhay na diskwalipikasyon sa pagkuha ng lisensya",
+        "en": "A fine and lifetime disqualification from getting a license"
       },
       {
-        "tl": "RA 10054",
-        "en": "RA 10054"
+        "tl": "Sususpindihin ang lisensya at siya ay pagmumultahin",
+        "en": "License suspension and a fine"
       },
       {
-        "tl": "RA 10913",
-        "en": "RA 10913"
-      },
-      {
-        "tl": "RA 10586",
-        "en": "RA 10586"
+        "tl": "Ang lisensya ay kukumpiskahin",
+        "en": "The license will be confiscated"
       }
     ],
     "answer": 0,
-    "explanation": {
-      "tl": "Ang RA 8750 ang nag-uutos na mag-seatbelt ang driver at mga pasahero habang tumatakbo ang sasakyan.",
-      "en": "RA 8750 requires the driver and passengers to wear seat belts while the vehicle is moving."
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b017",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang kaakibat na kaparusahan kung ang isang drayber ay mapatunayang huwad ang kanyang lisensiya?",
+      "en": "What is the penalty if a driver is proven to have a fake license?"
     },
-    "verified": null,
-    "source": "Seed question. Replace with reworded questions from the approved videos and verify against a current LTO source."
+    "choices": [
+      {
+        "tl": "Ang kaniyang lisensiya ay kukumpiskahin at hindi siya makakukuha ng lisensiya at makakapagmaneho ng sasakyang de-motor sa loob ng isang (1) taon matapos bayaran ang multa",
+        "en": "The license is confiscated and he cannot get a license or drive a motor vehicle for one (1) year after paying the fine"
+      },
+      {
+        "tl": "Siya ay ikukulong sa loob ng anim (6) na buwan at pagmumultahin",
+        "en": "He will be jailed for six (6) months and fined"
+      },
+      {
+        "tl": "Habambuhay nang hindi makakukuha ng lisensiya",
+        "en": "He can never get a license for life"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b019",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang mga pagsusuri na ginagawa upang malaman kung positibo sa alak ang isang drayber?",
+      "en": "What tests are done to find out if a driver is positive for alcohol?"
+    },
+    "choices": [
+      {
+        "tl": "Pag-tsek sa mata, paglakad at pagtayo sa isang paa",
+        "en": "Eye check, walking and standing on one foot"
+      },
+      {
+        "tl": "Pag-tsek sa mata, diretsong pagtakbo, luksong lundag",
+        "en": "Eye check, running straight, jumping jacks"
+      },
+      {
+        "tl": "Pagbabasa, pag-awit ng Lupang Hinirang at pag-inom ng isang litrong tubig",
+        "en": "Reading, singing the national anthem and drinking a liter of water"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b027",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang pinakamabigat na kaparusahan sa pagmamaneho nang nakainom o naka-droga?",
+      "en": "What is the heaviest penalty for driving drunk or on drugs?"
+    },
+    "choices": [
+      {
+        "tl": "6 buwan na suspensiyon",
+        "en": "6-month suspension"
+      },
+      {
+        "tl": "1 taong suspensiyon",
+        "en": "1-year suspension"
+      },
+      {
+        "tl": "Panghabambuhay na pagkakabawi ng lisensya",
+        "en": "Lifetime revocation of the license"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b028",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Pinahihintulutan ng Temporary Operator's Permit (TOP) ang nahuling drayber na magmaneho ng sasakyan sa loob ng:",
+      "en": "A Temporary Operator's Permit (TOP) allows the apprehended driver to drive for:"
+    },
+    "choices": [
+      {
+        "tl": "72 oras",
+        "en": "72 hours"
+      },
+      {
+        "tl": "1 linggo",
+        "en": "1 week"
+      },
+      {
+        "tl": "15 araw",
+        "en": "15 days"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b066",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang dapat gawin ng isang law enforcer kung makumpiska ang isang motorsiklo?",
+      "en": "What should a law enforcer do when a motorcycle is confiscated?"
+    },
+    "choices": [
+      {
+        "tl": "Gamitin ang motorsiklo pansamantala",
+        "en": "Use the motorcycle for the time being"
+      },
+      {
+        "tl": "I-surrender ang motorsiklo sa awtoridad",
+        "en": "Surrender the motorcycle to the authorities"
+      },
+      {
+        "tl": "Dalhin ang motorsiklo sa pinakamalapit na impounding area",
+        "en": "Bring the motorcycle to the nearest impounding area"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b070",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Ang 30-araw na suspensyon ng lisensya sa pagmamaneho ay ipapataw kung:",
+      "en": "A 30-day driver's license suspension is imposed if:"
+    },
+    "choices": [
+      {
+        "tl": "Kung ang paglabag sa trapiko ay mabigat",
+        "en": "The traffic violation is serious"
+      },
+      {
+        "tl": "Kung nabigo ang drayber na bayaran ang kaukulang multa sa loob ng 15 araw",
+        "en": "The driver fails to pay the corresponding fine within 15 days"
+      },
+      {
+        "tl": "Kung nabigo ang drayber na bayaran ang kaukulang multa sa loob ng 72 na oras",
+        "en": "The driver fails to pay the corresponding fine within 72 hours"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b071",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Sa normal na traffic violation, sino ang maaaring kumumpiska ng lisensya?",
+      "en": "For a normal traffic violation, who may confiscate a license?"
+    },
+    "choices": [
+      {
+        "tl": "Ang mga ahente o enforcer lamang na itinalaga ng LTO",
+        "en": "Only agents or enforcers deputized by the LTO"
+      },
+      {
+        "tl": "Kahit sino, basta ang paglabag ay nakapaloob sa R.A. No. 4136",
+        "en": "Anyone, as long as the violation is covered by R.A. No. 4136"
+      },
+      {
+        "tl": "Kahit sino, basta ang enforcer ay permanenteng empleyado ng gobyerno",
+        "en": "Anyone, as long as the enforcer is a permanent government employee"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b072",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Saan mo maaaring ireklamo o i-contest ang pagkakahuli sa iyo?",
+      "en": "Where can you file a complaint or contest your apprehension?"
+    },
+    "choices": [
+      {
+        "tl": "Sa tanggapan ng adyudikasyon",
+        "en": "At the adjudication office"
+      },
+      {
+        "tl": "Sa kalsada, bago umalis ang enforcer",
+        "en": "On the road, before the enforcer leaves"
+      },
+      {
+        "tl": "Sa alinmang tanggapan ng adyudikasyon",
+        "en": "At any adjudication office"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b073",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Maaari bang magkarga ng kargamento na lampas sa itinakdang timbang ng sasakyan?",
+      "en": "Can you carry cargo beyond the vehicle's set weight limit?"
+    },
+    "choices": [
+      {
+        "tl": "Oo",
+        "en": "Yes"
+      },
+      {
+        "tl": "Hindi",
+        "en": "No"
+      },
+      {
+        "tl": "Oo, kung ang karga ay madaling mabasag o nabubulok",
+        "en": "Yes, if the cargo is fragile or perishable"
+      }
+    ],
+    "answer": 1,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b074",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Kailan ka maaaring magsakay ng pasahero sa isang pook tawiran?",
+      "en": "When may you load passengers at a pedestrian crossing?"
+    },
+    "choices": [
+      {
+        "tl": "Kung hindi nakalingon ang mga traffic enforcer",
+        "en": "When traffic enforcers aren't looking"
+      },
+      {
+        "tl": "Kung naghihintay na ang pasahero",
+        "en": "When the passenger is already waiting"
+      },
+      {
+        "tl": "Ang pagsakay at pagbaba ng mga pasahero sa pook tawiran ay kailanman hindi pinahihintulutan",
+        "en": "Loading and unloading passengers at a pedestrian crossing is never allowed"
+      }
+    ],
+    "answer": 2,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b075",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Ano ang maaaring maging traffic violation ng isang drayber na nag-overtake sa isang interseksyon na may isang lane lamang papunta sa iisang direksyon?",
+      "en": "What could be the traffic violation of a driver who overtakes at an intersection with only one lane going in the same direction?"
+    },
+    "choices": [
+      {
+        "tl": "Pag-overtake sa isang interseksyon",
+        "en": "Overtaking at an intersection"
+      },
+      {
+        "tl": "Obstruction",
+        "en": "Obstruction"
+      },
+      {
+        "tl": "Pagbalewala sa senyas trapiko",
+        "en": "Disregarding traffic signs"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
+  },
+  {
+    "id": "tdc-b077",
+    "category": "multa",
+    "status": "published",
+    "stem": {
+      "tl": "Sino ang may pananagutan kung ang isang motorsiklo ay ginamit sa krimen?",
+      "en": "Who is liable if a motorcycle is used in a crime?"
+    },
+    "choices": [
+      {
+        "tl": "May-ari, drayber, backrider",
+        "en": "The owner, driver and back rider"
+      },
+      {
+        "tl": "Drayber lamang",
+        "en": "The driver only"
+      },
+      {
+        "tl": "Drayber at sakay nito",
+        "en": "The driver and the passenger"
+      }
+    ],
+    "answer": 0,
+    "source": "Paps Nards, TDC Reviewer 2024 (Updated) Part 2",
+    "verified": null
   }
 ]

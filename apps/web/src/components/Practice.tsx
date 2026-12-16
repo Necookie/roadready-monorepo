@@ -1,6 +1,6 @@
 import { u } from "../lib/paths";
 import { useEffect, useMemo, useState } from "react";
-import { shuffled, type Question } from "../lib/bank";
+import { inOrder, type Question } from "../lib/bank";
 import { useT } from "../lib/i18n";
 import { recordAnswer } from "../lib/store";
 import { Mark, QuestionView } from "./Question";
@@ -16,7 +16,7 @@ export function Practice({ questions, title, backHref, onRestart }: Props) {
   const [revealed, setRevealed] = useState(false);
   const [rightCount, setRightCount] = useState(0);
   const q = questions[idx];
-  const order = useMemo(() => (q ? shuffled(q.choices.length) : []), [q]);
+  const order = useMemo(() => (q ? inOrder(q.choices.length) : []), [q]);
   const done = idx >= questions.length;
   const correct = q && picked === q.answer;
 
@@ -36,7 +36,7 @@ export function Practice({ questions, title, backHref, onRestart }: Props) {
     const onKey = (e: KeyboardEvent) => {
       if (done || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "Enter" && (e.target as HTMLElement)?.closest?.("button, a")) return;
-      const n = Number(e.key);
+      const n = Number(e.key) || "abcd".indexOf(e.key.toLowerCase()) + 1;
       if (!revealed && n >= 1 && n <= order.length) setPicked(order[n - 1]);
       if (e.key === "Enter") {
         e.preventDefault();
@@ -109,7 +109,7 @@ export function Practice({ questions, title, backHref, onRestart }: Props) {
                   <span className="font-bold">{t("rightAnswer")}:</span> {q.choices[q.answer][lang]}
                 </p>
               )}
-              <p className="mt-2 text-sm text-ink-2">{q.explanation[lang]}</p>
+              {q.explanation && <p className="mt-2 text-sm text-ink-2">{q.explanation[lang]}</p>}
               <button className={`btn b3d w-full mt-4 ${correct ? "btn-good" : "btn-bad"}`} onClick={next} autoFocus>
                 {idx + 1 === questions.length ? t("finish") : t("next")}
               </button>
