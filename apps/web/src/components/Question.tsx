@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import type { Lang, Question } from "../lib/bank";
 import { useT } from "../lib/i18n";
 
@@ -27,7 +28,7 @@ export function QuestionView({ q, lang, order, picked, revealed, onPick }: Props
       <h2 className="text-xl leading-[26px] font-bold">{q.stem[lang]}</h2>
       {q.sign && (
         <div className="card mt-4 p-5 grid place-items-center">
-          <img src={`/signs/${q.sign}`} alt="" width={120} height={120} />
+          <img src={u(`/signs/${q.sign}`)} alt="" width={120} height={120} />
         </div>
       )}
       <div className="mt-5 flex flex-col gap-2.5" role="radiogroup">

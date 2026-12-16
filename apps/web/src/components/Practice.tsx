@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import { useEffect, useMemo, useState } from "react";
 import { shuffled, type Question } from "../lib/bank";
 import { useT } from "../lib/i18n";
@@ -49,7 +50,7 @@ export function Practice({ questions, title, backHref, onRestart }: Props) {
   if (done)
     return (
       <div className="card p-8 text-center max-w-lg mx-auto rise">
-        <img src="/illustrations/result-pass.svg" alt="" width={220} height={156} className="mx-auto stamp" />
+        <img src={u("/illustrations/result-pass.svg")} alt="" width={220} height={156} className="mx-auto stamp" />
         <h1 className="text-[28px] leading-[34px] font-extrabold mt-4">{t("setDone")}</h1>
         <p className="text-ink-2 mt-2">
           {rightCount}/{questions.length} {t("correctOf")}

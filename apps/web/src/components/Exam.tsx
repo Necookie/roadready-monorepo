@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { shuffle, shuffled, type Bank } from "../lib/bank";
 import { useT } from "../lib/i18n";
@@ -52,7 +53,7 @@ function SetupView({ bank }: { bank: Bank }) {
       picks: {},
       current: 0,
     });
-    location.href = "/exam/run/";
+    location.href = u("/exam/run/");
   };
   const facts = [
     { v: n, l: t("examItems") },
@@ -93,7 +94,7 @@ export function History({ records }: { records: ExamRecord[] }) {
       <h2 className="text-xl font-bold mb-3">{t("examHistory")}</h2>
       <div className="card divide-y-2 divide-line">
         {records.map((r) => (
-          <a key={r.id} href={`/exam/result/?id=${r.id}`} className="flex items-center gap-3 p-4 hover:bg-page">
+          <a key={r.id} href={u(`/exam/result/?id=${r.id}`)} className="flex items-center gap-3 p-4 hover:bg-page">
             <span className="flex-1 text-sm text-ink-2">
               {new Date(r.at).toLocaleDateString(lang === "tl" ? "fil-PH" : "en-PH", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}
             </span>
@@ -120,10 +121,11 @@ function RunView({ bank }: { bank: Bank }) {
   const [session, setSession] = useState<Session | null>(readSession);
   const [now, setNow] = useState(Date.now());
   const submitted = useRef(false);
+  const [asking, setAsking] = useState(0);
   const byId = useMemo(() => new Map(bank.questions.map((q) => [q.id, q])), [bank]);
 
   useEffect(() => {
-    if (!session) location.replace("/exam/");
+    if (!session) location.replace(u("/exam/"));
   }, [session]);
 
   const update = (fn: (s: Session) => Session) =>
@@ -137,7 +139,7 @@ function RunView({ bank }: { bank: Bank }) {
   const submit = (force = false) => {
     if (!session || submitted.current) return;
     const unanswered = session.items.filter((i) => session.picks[i.id] === undefined).length;
-    if (!force && unanswered && !confirm(t("submitConfirm", { n: unanswered }))) return;
+    if (!force && unanswered) return setAsking(unanswered);
     submitted.current = true;
     const perCat: ExamRecord["perCat"] = {};
     const results = session.items.map((it) => {
@@ -163,7 +165,7 @@ function RunView({ bank }: { bank: Bank }) {
     };
     saveExam(rec, results);
     writeSession(null);
-    location.replace(`/exam/result/?id=${rec.id}`);
+    location.replace(u(`/exam/result/?id=${rec.id}`));
   };
 
   useEffect(() => {
@@ -243,6 +245,22 @@ function RunView({ bank }: { bank: Bank }) {
         </div>
       </div>
 
+      {asking > 0 && (
+        <div className="fixed inset-0 z-50 bg-ink/40 flex items-end sm:items-center justify-center p-4" role="dialog" aria-modal="true">
+          <div className="sheet bg-white rounded-[20px] p-6 w-full max-w-sm">
+            <p className="font-bold">{t("submitConfirm", { n: asking })}</p>
+            <div className="mt-5 flex gap-3">
+              <button className="btn btn-secondary b3d flex-1" onClick={() => setAsking(0)} autoFocus>
+                {t("prev")}
+              </button>
+              <button className="btn btn-primary b3d flex-1" onClick={() => submit(true)}>
+                {t("submit")}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
       <aside className="mt-8 lg:mt-0">
         <div className="card p-4 lg:sticky lg:top-6">
           <p className="text-xs font-bold text-ink-2 mb-3">{t("allQuestions")}</p>
@@ -308,7 +326,7 @@ function ResultView({ bank }: { bank: Bank }) {
     return (
       <div className="card p-8 text-center">
         <p className="text-ink-2">{t("notFound")}</p>
-        <a className="btn btn-primary b3d mt-4" href="/exam/">
+        <a className="btn btn-primary b3d mt-4" href={u("/exam/")}>
           {t("examTitle")}
         </a>
       </div>
@@ -332,7 +350,7 @@ function ResultView({ bank }: { bank: Bank }) {
           </p>
           <p className="text-sm text-ink-2 mt-2">{rec.passed ? t("passedSub") : t("failedSub")}</p>
         </div>
-        {rec.passed && <img src="/illustrations/result-pass.svg" alt="" width={220} height={156} className="stamp" />}
+        {rec.passed && <img src={u("/illustrations/result-pass.svg")} alt="" width={220} height={156} className="stamp" />}
       </section>
 
       <h2 className="text-xl font-bold mt-8 mb-3">{t("byCategory")}</h2>
@@ -370,7 +388,7 @@ function ResultView({ bank }: { bank: Bank }) {
               return (
                 <details key={it.id} className="card p-4 group">
                   <summary className="cursor-pointer list-none flex gap-3 items-start">
-                    {q.sign && <img src={`/signs/${q.sign}`} alt="" width={40} height={40} />}
+                    {q.sign && <img src={u(`/signs/${q.sign}`)} alt="" width={40} height={40} />}
                     <span className="flex-1 font-bold">{q.stem[lang]}</span>
                     <span className="text-xs font-bold text-primary group-open:hidden">{t("why")}</span>
                   </summary>
@@ -392,11 +410,11 @@ function ResultView({ bank }: { bank: Bank }) {
 
       <div className="mt-8 flex flex-col sm:flex-row gap-3">
         {wrong.length > 0 && (
-          <a className="btn btn-primary b3d" href="/mistakes/">
+          <a className="btn btn-primary b3d" href={u("/mistakes/")}>
             {t("retryMistakes")}
           </a>
         )}
-        <a className="btn btn-secondary b3d" href="/exam/">
+        <a className="btn btn-secondary b3d" href={u("/exam/")}>
           {t("newExam")}
         </a>
       </div>

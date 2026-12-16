@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import type { Bank } from "../lib/bank";
 import { useT } from "../lib/i18n";
 import { dueCount, mistakeIds, useStore, type State } from "../lib/store";
@@ -36,9 +37,9 @@ function HomeView({ bank }: { bank: Bank }) {
   const lastStats = categoryStats(bank, s, last.id);
   const started = Object.keys(s.cards).length > 0;
   const counts = [
-    { label: t("answered"), value: Object.keys(s.cards).length, href: "/progress/" },
-    { label: t("mistakes"), value: mistakeIds(s).length, href: "/mistakes/" },
-    { label: t("flashcardsDue"), value: dueCount(s), href: "/flashcards/" },
+    { label: t("answered"), value: Object.keys(s.cards).length, href: u("/progress/") },
+    { label: t("mistakes"), value: mistakeIds(s).length, href: u("/mistakes/") },
+    { label: t("flashcardsDue"), value: dueCount(s), href: u("/flashcards/") },
   ];
   const lastExam = s.exams[0];
 
@@ -71,7 +72,7 @@ function HomeView({ bank }: { bank: Bank }) {
               </span>
             </div>
           </div>
-          <a href={`/review/${last.id}/`} className="btn btn-primary b3d sm:min-w-40">
+          <a href={u(`/review/${last.id}/`)} className="btn btn-primary b3d sm:min-w-40">
             {started ? t("continueBtn") : t("startBtn")}
           </a>
         </div>
@@ -91,8 +92,8 @@ function HomeView({ bank }: { bank: Bank }) {
         {bank.categories.map((c, i) => {
           const st = categoryStats(bank, s, c.id);
           return (
-            <a key={c.id} href={`/review/${c.id}/`} className="tile-ink b3d p-3 flex flex-col rise" style={{ animationDelay: `${120 + i * 70}ms` }}>
-              <img src={`/illustrations/${c.illustration}`} alt="" width={160} height={160} className="w-full max-w-[120px] mx-auto aspect-square" />
+            <a key={c.id} href={u(`/review/${c.id}/`)} className="tile-ink b3d p-3 flex flex-col rise" style={{ animationDelay: `${120 + i * 70}ms` }}>
+              <img src={u(`/illustrations/${c.illustration}`)} alt="" width={160} height={160} className="w-full max-w-[120px] mx-auto aspect-square" />
               <p className="font-bold text-sm sm:text-base mt-2 leading-tight min-h-10">{c[lang]}</p>
               <div className="flex items-center gap-2 mt-2">
                 <div className="flex-1">
@@ -110,9 +111,9 @@ function HomeView({ bank }: { bank: Bank }) {
 
       <h2 className="text-xl font-bold mt-8 mb-3">{t("quickLinks")}</h2>
       <section className="grid sm:grid-cols-3 gap-3">
-        <QuickLink href="/exam/" icon="nav-exam" title={t("examTitle")} sub={lastExam ? `${t("examLast")}: ${lastExam.score}/${lastExam.total}` : t("examLinkSub")} />
-        <QuickLink href="/mistakes/" icon="nav-mistakes" title={t("mistakesTitle")} sub={t("mistakesLinkSub")} />
-        <QuickLink href="/signs/" icon="nav-signs" title={t("signsLink")} sub={t("signsLinkSub")} />
+        <QuickLink href={u("/exam/")} icon="nav-exam" title={t("examTitle")} sub={lastExam ? `${t("examLast")}: ${lastExam.score}/${lastExam.total}` : t("examLinkSub")} />
+        <QuickLink href={u("/mistakes/")} icon="nav-mistakes" title={t("mistakesTitle")} sub={t("mistakesLinkSub")} />
+        <QuickLink href={u("/signs/")} icon="nav-signs" title={t("signsLink")} sub={t("signsLinkSub")} />
       </section>
     </div>
   );
@@ -121,7 +122,7 @@ function HomeView({ bank }: { bank: Bank }) {
 function QuickLink({ href, icon, title, sub }: { href: string; icon: string; title: string; sub: string }) {
   return (
     <a href={href} className="b3d bg-white rounded-[20px] p-4 flex items-center gap-3">
-      <img src={`/icons/${icon}.svg`} alt="" width={40} height={40} />
+      <img src={u(`/icons/${icon}.svg`)} alt="" width={40} height={40} />
       <div>
         <p className="font-bold">{title}</p>
         <p className="text-sm text-ink-2">{sub}</p>

@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import type { Bank } from "../lib/bank";
 import { useT } from "../lib/i18n";
 import { streak, useStore } from "../lib/store";
@@ -14,7 +15,7 @@ function SignsView({ bank }: { bank: Bank }) {
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {signs.map((q, i) => (
           <article key={q.id} className="card p-4 flex gap-4 rise" style={{ animationDelay: `${i * 50}ms` }}>
-            <img src={`/signs/${q.sign}`} alt="" width={72} height={72} className="flex-none" />
+            <img src={u(`/signs/${q.sign}`)} alt="" width={72} height={72} className="flex-none" />
             <div>
               <h2 className="font-bold leading-snug">{q.choices[q.answer][lang]}</h2>
               <p className="text-sm text-ink-2 mt-1">{q.explanation[lang]}</p>
@@ -61,7 +62,7 @@ function ProgressView({ bank }: { bank: Bank }) {
           const st = categoryStats(bank, s, c.id);
           const state = st.weak ? "weak" : st.done ? "done" : undefined;
           return (
-            <a key={c.id} href={`/review/${c.id}/`} className="block">
+            <a key={c.id} href={u(`/review/${c.id}/`)} className="block">
               <div className="flex items-center gap-2 mb-1.5">
                 <span className="flex-1 font-bold text-sm">{c[lang]}</span>
                 {st.weak && <span className="badge badge-weak">{t("weak")}</span>}
@@ -80,11 +81,11 @@ function ProgressView({ bank }: { bank: Bank }) {
       ) : (
         <div className="mt-8">
           <EmptyState
-            img="/illustrations/empty-clear-road.svg"
+            img={u("/illustrations/empty-clear-road.svg")}
             title={t("examHistory")}
             sub={t("noExams")}
             action={
-              <a className="btn btn-primary b3d" href="/exam/">
+              <a className="btn btn-primary b3d" href={u("/exam/")}>
                 {t("examTitle")}
               </a>
             }

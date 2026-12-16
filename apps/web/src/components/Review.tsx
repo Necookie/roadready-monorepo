@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import { useEffect, useMemo, useState } from "react";
 import { shuffle, type Bank, type Question } from "../lib/bank";
 import { useT } from "../lib/i18n";
@@ -27,8 +28,8 @@ function HubView({ bank }: { bank: Bank }) {
         {bank.categories.map((c, i) => {
           const st = categoryStats(bank, s, c.id);
           return (
-            <a key={c.id} href={`/review/${c.id}/`} className="tile-ink b3d p-4 flex items-center gap-4 rise" style={{ animationDelay: `${i * 70}ms` }}>
-              <img src={`/illustrations/${c.illustration}`} alt="" width={88} height={88} />
+            <a key={c.id} href={u(`/review/${c.id}/`)} className="tile-ink b3d p-4 flex items-center gap-4 rise" style={{ animationDelay: `${i * 70}ms` }}>
+              <img src={u(`/illustrations/${c.illustration}`)} alt="" width={88} height={88} />
               <div className="flex-1">
                 <p className="font-bold">{c[lang]}</p>
                 <p className="text-sm text-ink-2">
@@ -69,7 +70,7 @@ function CategoryRun({ bank, category }: { bank: Bank; category: string }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [bank, category, round]);
   if (!cat) return null;
-  return <Practice key={round} questions={qs} title={cat[lang]} backHref="/review/" onRestart={() => setRound((r) => r + 1)} />;
+  return <Practice key={round} questions={qs} title={cat[lang]} backHref={u("/review/")} onRestart={() => setRound((r) => r + 1)} />;
 }
 
 export function ReviewCategory({ category }: { category: string }) {
@@ -88,11 +89,11 @@ function MistakesRun({ bank }: { bank: Bank }) {
       <div>
         <PageHeader title={t("mistakesTitle")} sub={t("mistakesSub")} />
         <EmptyState
-          img="/illustrations/empty-clear-road.svg"
+          img={u("/illustrations/empty-clear-road.svg")}
           title={t("noMistakes")}
           sub={t("noMistakesSub")}
           action={
-            <a className="btn btn-primary b3d" href="/review/">
+            <a className="btn btn-primary b3d" href={u("/review/")}>
               {t("reviewTitle")}
             </a>
           }

@@ -1,3 +1,4 @@
+import { u } from "./paths";
 import { useEffect, useState } from "react";
 
 export type Lang = "tl" | "en";
@@ -35,7 +36,7 @@ let pending: Promise<Bank> | null = null;
 
 export function loadBank(): Promise<Bank> {
   if (cache) return Promise.resolve(cache);
-  pending ??= fetch("/bank.json")
+  pending ??= fetch(u("/bank.json"))
     .then((r) => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json() as Promise<Bank>;

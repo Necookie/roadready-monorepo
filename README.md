@@ -20,6 +20,7 @@ pnpm install
 pnpm dev        # builds bank.json, then starts the dev server
 pnpm validate   # checks the question bank
 pnpm build      # bank.json + static site in apps/web/dist
+pnpm --filter @roadready/web build:preview   # same site with relative links, for sub-path hosts
 ```
 
 ## Features

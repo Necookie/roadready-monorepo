@@ -116,7 +116,7 @@ const pageTitle = title === "RoadReady" ? "RoadReady · LTO TDC reviewer" : `${t
         paint();
         window.addEventListener("storage", paint);
         window.addEventListener("rr:change", paint);
-        if ("serviceWorker" in navigator && location.hostname !== "localhost") {
+        if ("serviceWorker" in navigator && location.hostname !== "localhost" && location.pathname.indexOf("/_f/") < 0) {
           window.addEventListener("load", function () {
             navigator.serviceWorker.register("/sw.js");
           });

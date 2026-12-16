@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import { useMemo, useState } from "react";
 import { shuffle, type Bank } from "../lib/bank";
 import { useT } from "../lib/i18n";
@@ -32,7 +33,7 @@ function Deck({ bank }: { bank: Bank }) {
       <div>
         {header}
         <EmptyState
-          img="/illustrations/empty-clear-road.svg"
+          img={u("/illustrations/empty-clear-road.svg")}
           title={t("flashDone")}
           sub={t("flashDoneSub")}
           action={
@@ -64,7 +65,7 @@ function Deck({ bank }: { bank: Bank }) {
       </div>
 
       <div key={`${q.id}-${flipped}`} className={`card p-6 min-h-80 flex flex-col ${flipped ? "flip border-primary bg-primary-soft" : "rise"}`}>
-        {q.sign && <img src={`/signs/${q.sign}`} alt="" width={96} height={96} className="mx-auto mb-4" />}
+        {q.sign && <img src={u(`/signs/${q.sign}`)} alt="" width={96} height={96} className="mx-auto mb-4" />}
         <p className="text-xl font-bold leading-[26px]">{q.stem[lang]}</p>
         {flipped && (
           <div className="mt-5 pt-5 border-t-2 border-line">

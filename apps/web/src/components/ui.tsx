@@ -1,3 +1,4 @@
+import { u } from "../lib/paths";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useBank, type Bank } from "../lib/bank";
 import { useT } from "../lib/i18n";
@@ -82,11 +83,11 @@ export function LoopVideo({ className = "", height }: { className?: string; heig
   const style = { height, width: "100%", objectFit: "cover" as const };
   return (
     <div className={className}>
-      <video ref={ref} className="loopv" style={style} autoPlay muted loop playsInline preload="auto" poster="/media/jeep-loop-poster.jpg" aria-hidden="true">
-        <source src="/media/jeep-loop.webm" type="video/webm" />
-        <source src="/media/jeep-loop.mp4" type="video/mp4" />
+      <video ref={ref} className="loopv" style={style} autoPlay muted loop playsInline preload="auto" poster={u("/media/jeep-loop-poster.jpg")} aria-hidden="true">
+        <source src={u("/media/jeep-loop.webm")} type="video/webm" />
+        <source src={u("/media/jeep-loop.mp4")} type="video/mp4" />
       </video>
-      <img className="loopp" style={style} src="/media/jeep-loop-poster.jpg" alt="" />
+      <img className="loopp" style={style} src={u("/media/jeep-loop-poster.jpg")} alt="" />
     </div>
   );
 }
@@ -106,7 +107,7 @@ export function LoadingScreen() {
           <span className="w-2/5" style={{ animation: "loadbar 1.2s ease-in-out infinite" }} />
         </div>
         <div className="card mt-8 p-4 flex gap-3 text-left items-center">
-          <img src="/signs/yield.svg" alt="" width={44} height={44} />
+          <img src={u("/signs/yield.svg")} alt="" width={44} height={44} />
           <div>
             <p className="text-xs font-bold text-primary-edge">{t("tip")}</p>
             <p className="text-sm text-ink-2">{t("tipText")}</p>
